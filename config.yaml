@@ -410,6 +410,9 @@ sites:
 
 hours_old: 48                   # normal daily run looks back 2 days; duplicates are removed
 pause_seconds: 4                # wait between searches (each runner does only a share of them)
+linkedin_pause_seconds: 12      # extra wait after each LinkedIn search (LinkedIn rate-limits with 429s)
+linkedin_jitter_seconds: 8      # plus a random 0-8 seconds, so runners don't search in step
+linkedin_stagger_seconds: 20    # runner N starts LinkedIn N x 20 seconds after the run begins
 fetch_description: false        # descriptions are fetched later, only for jobs that need a visa / nationals check
 feed_window_days: 3             # feeds: only jobs posted in the last 3 days count as new
 repost_window_days: 30          # a job seen again within 30 days is not added again
