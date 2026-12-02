@@ -14,6 +14,7 @@ import html
 import json
 import logging
 import os
+import random
 import re
 import sys
 import time
@@ -128,10 +129,20 @@ class _BlockWatch(logging.Handler):
             self.hits += 1
 
 
-def jobspy_searches(plan, hours, deadline):
+def _linkedin_pause():
+    """Extra wait after each LinkedIn search, with some randomness so runners don't hit it in step."""
+    base = float(CONFIG.get("linkedin_pause_seconds", 12))
+    jitter = float(CONFIG.get("linkedin_jitter_seconds", 8))
+    return base + random.uniform(0, jitter)
+
+
+def jobspy_searches(plan, hours, deadline, linkedin_not_before=0.0):
+    """linkedin_not_before: no LinkedIn search starts before this time (staggers the parallel runners)."""
     from jobspy import scrape_jobs
     watch = _BlockWatch()
-    for name in ("JobSpy:LinkedIn", "JobSpy:Indeed"):
+    # jobspy 1.5+ logs under "jobspy.linkedin" / "jobspy.indeed"; those records reach the "jobspy" logger.
+    # The old names are kept for older jobspy versions.
+    for name in ("jobspy", "JobSpy:LinkedIn", "JobSpy:Indeed"):
         logging.getLogger(name).addHandler(watch)
     rows, log, stats = [], [], Counter()
     fails, blocked_streak, paused, skip, retry = Counter(), 0, False, set(), []
@@ -140,6 +151,8 @@ def jobspy_searches(plan, hours, deadline):
         nonlocal blocked_streak
         site, q, kw, market, sponsor_q = item
         where = kw.get("location") or kw.get("country_indeed")
+        if site == "linkedin" and time.time() < linkedin_not_before:
+            time.sleep(linkedin_not_before - time.time())
         watch.hits = 0
         try:
             df = scrape_jobs(site_name=[site], search_term=q, hours_old=hours, proxies=_proxies(),
@@ -162,7 +175,11 @@ def jobspy_searches(plan, hours, deadline):
             else:
                 stats["ok"] += 1
                 blocked_streak = 0 if site == "linkedin" else blocked_streak
-                log.append(f"{site} | {where} | {q[:50]} | {len(df)}" + (" (retry)" if attempt else ""))
+                partial = site == "linkedin" and watch.hits and len(df) > 0
+                if partial:   # got some results, then LinkedIn cut it off
+                    stats["partial"] += 1
+                log.append(f"{site} | {where} | {q[:50]} | {len(df)}" + (" (retry)" if attempt else "")
+                           + (" (cut short: blocked)" if partial else ""))
         except Exception as e:
             fails[site] += 1
             stats["failed"] += 1
@@ -188,7 +205,7 @@ def jobspy_searches(plan, hours, deadline):
             else:
                 skip.add("linkedin")
                 log.append("linkedin: still blocked, skipped the rest on this runner")
-        time.sleep(CONFIG["pause_seconds"])
+        time.sleep(CONFIG["pause_seconds"] + (_linkedin_pause() if item[0] == "linkedin" else 0))
 
     # blocked searches get one more try at the end, slower
     if retry and time.time() < deadline:
@@ -200,7 +217,7 @@ def jobspy_searches(plan, hours, deadline):
                 stats["blocked"] += 1
                 continue
             one(item, 1)
-            time.sleep(CONFIG["pause_seconds"] * 2)
+            time.sleep(CONFIG["pause_seconds"] * 2 + _linkedin_pause())
     elif retry:
         stats["blocked"] += len(retry)
     return rows, log, stats
@@ -255,13 +272,23 @@ def collect(shard=0, shards=1, role="all"):
 
     # ---- JobSpy searches: each site's searches are dealt round-robin across runners
     plan = search_plan() if do_search else []
-    mine = []
+    per_site = []
     for k, site in enumerate(("linkedin", "indeed")):
-        mine += my_share([p for p in plan if p[0] == site], shard, shards, offset=k)
-    if mine:   # start at a different search each day, so any searches cut by the time limit rotate
-        k = today.toordinal() % len(mine)
-        mine = mine[k:] + mine[:k]
-    js_rows, log, js_stats = jobspy_searches(mine, hours, deadline - (6 if private else 15) * 60) if mine else ([], [], Counter())
+        lst = my_share([p for p in plan if p[0] == site], shard, shards, offset=k)
+        if lst:   # start at a different search each day, so any searches cut by the time limit rotate
+            r = today.toordinal() % len(lst)
+            lst = lst[r:] + lst[:r]
+        per_site.append(lst)
+    # Alternate Indeed and LinkedIn so LinkedIn searches are spread out instead of fired back to back.
+    li, ind = per_site
+    mine = []
+    for i in range(max(len(li), len(ind))):
+        mine += ind[i:i + 1] + li[i:i + 1]
+    # Stagger the parallel runners: runner N waits N x stagger seconds before its first LinkedIn search
+    # (Indeed searches run meanwhile), so they don't all hit LinkedIn at the same moment.
+    li_start = t0 + shard * float(CONFIG.get("linkedin_stagger_seconds", 20))
+    js_rows, log, js_stats = (jobspy_searches(mine, hours, deadline - (6 if private else 15) * 60, li_start)
+                              if mine else ([], [], Counter()))
 
     # ---- feeds and sites
     tasks_ok, tasks_failed = Counter(), Counter()
@@ -341,7 +368,8 @@ def collect(shard=0, shards=1, role="all"):
                screened=screened, opened=sorted(set(opened)), site_state=state_updates, log=log,
                dropped_location=dict(dropped_loc.most_common(40)),
                stats=dict(searches_planned=len(mine), searches_ok=js_stats["ok"], searches_failed=js_stats["failed"],
-                          searches_blocked=js_stats["blocked"], searches_skipped=js_stats["skipped_time"] + js_stats["skipped_blocked"],
+                          searches_blocked=js_stats["blocked"], searches_partial=js_stats["partial"],
+                          searches_skipped=js_stats["skipped_time"] + js_stats["skipped_blocked"],
                           sources_ok=sum(tasks_ok.values()), sources_failed=sum(tasks_failed.values()),
                           minutes=round((time.time() - t0) / 60, 1)))
     (OUT / f"shard_{role}_{shard}.json").write_text(json.dumps(out, ensure_ascii=False, default=str))
@@ -642,7 +670,8 @@ def merge(shard_dir=OUT):
     cities_hit = sorted(set(fresh["city"])) if len(fresh) else []
     summary = (f"raw={stats['raw']}  matching={len(fresh)}  new={len(new)}  total={len(hist)}  coverage={coverage}%\n"
                f"Searches: {stats['searches_ok']}/{stats['searches_planned']} done, {stats['searches_failed']} failed, "
-               f"{stats['searches_blocked']} blocked, {stats['searches_skipped']} skipped\n"
+               f"{stats['searches_blocked']} blocked, {stats['searches_partial']} cut short by blocks, "
+               f"{stats['searches_skipped']} skipped\n"
                f"New by city: {new['city'].value_counts().to_dict() if len(new) else {}}\n"
                f"New by role group: {new['role_group'].value_counts().to_dict() if len(new) else {}}\n"
                f"Cities with matching jobs today: {', '.join(cities_hit)}")
