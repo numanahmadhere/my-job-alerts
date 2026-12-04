@@ -256,3 +256,55 @@ probe | checked 0 | {}
 employers | to check 12596
 employers | checked 12596 | {"active": 7181, "inactive": 10233, "empty": 4736, "error": 4862}
 done in 32 min
+Discovery (monthly) 2026-12-04
+commoncrawl | CC-MAIN-2026-47 | 300 index files
+commoncrawl | greenhouse | urls 25442 | boards 3212
+commoncrawl | lever | urls 616 | boards 0
+commoncrawl | workable | urls 13550 | boards 3733
+commoncrawl | ashby | urls 3127 | boards 894
+commoncrawl | smartrecruiters | urls 3660 | boards 870
+commoncrawl | recruitee | urls 4689 | boards 643
+commoncrawl | bamboohr | urls 361 | boards 4
+commoncrawl | personio | urls 7837 | boards 1068
+commoncrawl | personio | urls 4652 | boards 1044
+commoncrawl | workday | urls 72359 | boards 3442
+commoncrawl | breezy | urls 694 | boards 60
+commoncrawl | teamtailor | urls 11067 | boards 682
+commoncrawl | pinpoint | urls 320 | boards 51
+commoncrawl | oracle | urls 12561 | boards 1049
+commoncrawl | successfactors | urls 0 | boards 0
+commoncrawl | successfactors | urls 2 | boards 2
+commoncrawl | taleo | urls 656 | boards 515
+commoncrawl | icims | urls 15333 | boards 1662
+commoncrawl | new employers added 5016 (total 32028)
+commoncrawl | .ae careers sites | 1431
+commoncrawl | .bh careers sites | 35
+commoncrawl | .eg careers sites | 166
+commoncrawl | .jo careers sites | 88
+commoncrawl | .kw careers sites | 70
+commoncrawl | .om careers sites | 83
+commoncrawl | .pk careers sites | 932
+commoncrawl | .qa careers sites | 167
+commoncrawl | .sa careers sites | 903
+commoncrawl | .au careers sites | 4000
+commoncrawl | .ca careers sites | 4000
+commoncrawl | .cz careers sites | 4000
+commoncrawl | .de | FAILED: HTTP Error: HTTP GET error on 'https://data.commoncrawl.org/cc-index/table/cc-main/warc/crawl=CC-MAIN-2026-47/subset=war
+commoncrawl | .hu | FAILED: HTTP Error: HTTP GET error on 'https://data.commoncrawl.org/cc-index/table/cc-main/warc/crawl=CC-MAIN-2026-47/subset=war
+commoncrawl | .ie | FAILED: HTTP Error: HTTP GET error on 'https://data.commoncrawl.org/cc-index/table/cc-main/warc/crawl=CC-MAIN-2026-47/subset=war
+commoncrawl | .jp | FAILED: HTTP Error: HTTP GET error on 'https://data.commoncrawl.org/cc-index/table/cc-main/warc/crawl=CC-MAIN-2026-47/subset=war
+commoncrawl | .my | FAILED: HTTP Error: HTTP GET error on 'https://data.commoncrawl.org/cc-index/table/cc-main/warc/crawl=CC-MAIN-2026-47/subset=war
+commoncrawl | .nl | FAILED: HTTP Error: HTTP GET error on 'https://data.commoncrawl.org/cc-index/table/cc-main/warc/crawl=CC-MAIN-2026-47/subset=war
+commoncrawl | .nz | FAILED: HTTP Error: HTTP GET error on 'https://data.commoncrawl.org/cc-index/table/cc-main/warc/crawl=CC-MAIN-2026-47/subset=war
+commoncrawl | .pl | FAILED: HTTP Error: HTTP GET error on 'https://data.commoncrawl.org/cc-index/table/cc-main/warc/crawl=CC-MAIN-2026-47/subset=war
+commoncrawl | .pt | FAILED: HTTP Error: HTTP GET error on 'https://data.commoncrawl.org/cc-index/table/cc-main/warc/crawl=CC-MAIN-2026-47/subset=war
+commoncrawl | .sg | FAILED: HTTP Error: HTTP GET error on 'https://data.commoncrawl.org/cc-index/table/cc-main/warc/crawl=CC-MAIN-2026-47/subset=war
+commoncrawl | .tr | FAILED: HTTP Error: HTTP GET error on 'https://data.commoncrawl.org/cc-index/table/cc-main/warc/crawl=CC-MAIN-2026-47/subset=war
+commoncrawl | .uk | FAILED: HTTP Error: HTTP GET error on 'https://data.commoncrawl.org/cc-index/table/cc-main/warc/crawl=CC-MAIN-2026-47/subset=war
+commoncrawl | new websites added 7987 (total 125331)
+probe | websites to check 7987
+probe | checked 7987 | {"active": 7388, "none": 353, "error": 178, "unreachable": 68}
+website | new employers added 50 (total 32078)
+employers | to check 5318
+employers | checked 5318 | {"active": 8159, "inactive": 12272, "error": 5628, "empty": 6019}
+done in 36 min
