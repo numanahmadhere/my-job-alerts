@@ -1,80 +1,83 @@
-Run at 2026-12-03 22:03 PKT (daily, 14 runners)
-raw=535421  matching=1042  new=229  total=27758  coverage=97%
-Searches: 613/628 done, 0 failed, 15 blocked, 133 cut short by blocks, 0 skipped
-New by city: {'London': 26, 'Singapore': 23, 'Kuala Lumpur': 17, 'Munich': 12, 'Dubai': 10, 'Doha': 9, 'Remote': 9, 'Berlin': 9, 'Lahore': 8, 'Amsterdam': 7, 'Dublin': 7, 'Sydney': 7, 'Cairo': 6, 'Istanbul': 6, 'UK (city not stated)': 5, 'Riyadh': 5, 'Islamabad': 4, 'Canada (city not stated)': 4, 'Melbourne': 4, 'Warsaw': 4, 'Budapest': 4, 'Abu Dhabi': 3, 'Hamburg': 3, 'Toronto': 3, 'Montreal': 3, 'Egypt (city not stated)': 3, 'Prague': 3, 'Ras Al Khaimah': 2, 'Germany (city not stated)': 2, 'Tokyo': 2, 'Karachi': 2, 'Jeddah': 2, 'Birmingham': 2, 'Vancouver': 2, 'Australia (city not stated)': 2, 'Kuwait (city not stated)': 1, 'Kuwait City': 1, 'Giza': 1, 'Auckland': 1, 'Manchester': 1, 'Lisbon': 1, 'Czechia (city not stated)': 1, 'Poland (city not stated)': 1, 'Manama': 1}
-New by role group: {'Data & BI': 73, 'AI Product / Applied AI': 46, 'Strategy & Ops': 42, 'Data Science': 37, 'RevOps': 29, 'Teaching & Faculty': 2}
-Cities with matching jobs today: Abu Dhabi, Amsterdam, Auckland, Australia (city not stated), Berlin, Birmingham, Budapest, Cairo, Canada (city not stated), Czechia (city not stated), Dhahran, Doha, Dubai, Dublin, Egypt (city not stated), Frankfurt, Germany (city not stated), Giza, Hamburg, Ireland (city not stated), Islamabad, Istanbul, Japan (city not stated), Jeddah, Karachi, Kraków, Kuala Lumpur, Kuwait (city not stated), Kuwait City, Lahore, Lisbon, London, Malaysia (city not stated), Manama, Manchester, Melbourne, Montreal, Munich, Muscat, Netherlands (city not stated), New Zealand (city not stated), Pakistan (city not stated), Poland (city not stated), Portugal (city not stated), Prague, Ras Al Khaimah, Remote, Riyadh, Rotterdam, Saudi Arabia (city not stated), Sharjah, Singapore, Sydney, The Hague, Tokyo, Toronto, Turkey (city not stated), UAE (city not stated), UK (city not stated), Vancouver, Warsaw
+Run at 2026-12-04 08:19 PKT (daily, 14 runners)
+raw=532483  matching=898  new=90  total=27848  coverage=95%
+Searches: 595/628 done, 0 failed, 25 blocked, 150 cut short by blocks, 8 skipped
+New by city: {'London': 13, 'Remote': 10, 'Toronto': 9, 'Dubai': 6, 'Budapest': 4, 'Tokyo': 3, 'Lahore': 3, 'Canada (city not stated)': 3, 'Singapore': 3, 'Berlin': 3, 'Poland (city not stated)': 3, 'Dublin': 3, 'Istanbul': 2, 'Kuala Lumpur': 2, 'Sydney': 2, 'Melbourne': 2, 'Doha': 1, 'Amsterdam': 1, 'Islamabad': 1, 'Jeddah': 1, 'Malaysia (city not stated)': 1, 'Rotterdam': 1, 'Karachi': 1, 'Cairo': 1, 'Riyadh': 1, 'Saudi Arabia (city not stated)': 1, 'Australia (city not stated)': 1, 'Pakistan (city not stated)': 1, 'Kraków': 1, 'Frankfurt': 1, 'Warsaw': 1, 'Prague': 1, 'Vancouver': 1, 'Montreal': 1, 'Abu Dhabi': 1}
+New by role group: {'Data & BI': 39, 'Strategy & Ops': 15, 'Data Science': 15, 'RevOps': 13, 'AI Product / Applied AI': 7, 'Teaching & Faculty': 1}
+Cities with matching jobs today: Abu Dhabi, Amsterdam, Auckland, Australia (city not stated), Berlin, Birmingham, Budapest, Cairo, Canada (city not stated), Dhahran, Doha, Dubai, Dublin, Egypt (city not stated), Frankfurt, Germany (city not stated), Hamburg, Ireland (city not stated), Islamabad, Istanbul, Japan (city not stated), Jeddah, Karachi, Kraków, Kuala Lumpur, Kuwait City, Lahore, Lisbon, London, Malaysia (city not stated), Manchester, Melbourne, Montreal, Munich, Muscat, Netherlands (city not stated), New Zealand (city not stated), Pakistan (city not stated), Poland (city not stated), Portugal (city not stated), Prague, Remote, Riyadh, Rotterdam, Saudi Arabia (city not stated), Sharjah, Singapore, Sydney, The Hague, Tokyo, Toronto, Turkey (city not stated), UAE (city not stated), UK (city not stated), Vancouver, Warsaw
 
-Matching titles dropped for location (top 25): {"San Francisco": 223, "World Wide - Remote": 191, "United States": 138, "United States | United States": 135, "United States of America": 126, "New York City": 101, "San Francisco, CA": 98, "New York, NY": 92, "New York": 85, "India": 67, "Paris": 55, "Spain": 54, "Argentina | Argentina": 49, "Paris | IDF | fr | Paris, IDF, France": 46, "Brazil | Brazil": 46, "New York | New York | United States | New York | New York | ": 44, "San Francisco | California | United States | San Francisco |": 44, "Remote - United States": 43, "Thailand": 39, "Indonesia": 38, "Madrid": 38, "New York, NY, United States | US": 37, "Mexico | Mexico": 37, "Costa Mesa, California, United States": 37, "Philippines": 35}
+Matching titles dropped for location (top 25): {"San Francisco": 224, "World Wide - Remote": 191, "United States": 139, "United States | United States": 134, "United States of America": 126, "New York City": 101, "San Francisco, CA": 97, "New York, NY": 91, "New York": 84, "India": 67, "Paris": 57, "Spain": 54, "Argentina | Argentina": 49, "Paris | IDF | fr | Paris, IDF, France": 46, "Brazil | Brazil": 46, "San Francisco | California | United States | San Francisco |": 46, "New York | New York | United States | New York | New York | ": 45, "Remote - United States": 41, "Thailand": 39, "New York, NY, United States | US": 38, "Indonesia": 38, "Madrid": 38, "Mexico | Mexico": 37, "United States | US": 37, "Costa Mesa, California, United States": 37}
 
---- search runner 1/10 (23.5 min)
-indeed | Kuwait | analytics manager | 0
-linkedin | Saudi Arabia | lecturer | 20
+--- search runner 1/10 (23.4 min)
 indeed | Egypt | business analyst | 8
-linkedin | Qatar | data scientist | 21
-indeed | Egypt | AI specialist | 7
-linkedin | Bahrain | strategy and planning | 30 (cut short: blocked)
+linkedin | Qatar | data scientist | 10 (cut short: blocked)
+indeed | Egypt | AI specialist | 6
+linkedin | Bahrain | strategy and planning | BLOCKED (will retry)
 indeed | Turkey | AI product visa sponsorship | 0
 linkedin | Oman | AI product | 2
-indeed | Singapore | business analyst | 46
-linkedin | Kuwait | sales operations | BLOCKED (will retry)
+indeed | Singapore | business analyst | 44
+linkedin | Kuwait | sales operations | 15
 indeed | Japan | data scientist visa sponsorship | 0
-linkedin | Jordan | revenue operations | 5
+linkedin | Jordan | revenue operations | 8
 indeed | UK | strategy visa sponsorship | 100
-linkedin | Egypt | business intelligence | 10 (cut short: blocked)
-indeed | Ireland | AI product visa sponsorship | 0
-linkedin | Istanbul, Türkiye | data analyst | 50
+linkedin | Egypt | business intelligence | BLOCKED (will retry)
+indeed | Ireland | AI product visa sponsorship | 1
+linkedin | Istanbul, Türkiye | data analyst | 20 (cut short: blocked)
 indeed | Netherlands | business analyst visa sponsorship | 0
 linkedin | Kuala Lumpur, Malaysia | strategy and planning | 10 (cut short: blocked)
 indeed | Poland | data scientist visa sponsorship | 0
-linkedin | Tokyo, Japan | data scientist visa sponsorship | 43
+linkedin | Tokyo, Japan | data scientist visa sponsorship | 10 (cut short: blocked)
 indeed | Hungary | strategy visa sponsorship | 1
-linkedin | United Kingdom | data analyst visa sponsorship | 40 (cut short: blocked)
+linkedin | United Kingdom | data analyst visa sponsorship | 30 (cut short: blocked)
 indeed | Czech Republic | AI product visa sponsorship | 0
 linkedin | Ireland | AI product manager visa sponsorship | BLOCKED (will retry)
 indeed | Canada | business analyst visa sponsorship | 0
-linkedin | Netherlands | data scientist visa sponsorship | 30 (cut short: blocked)
+linkedin | Netherlands | data scientist visa sponsorship | 20 (cut short: blocked)
 indeed | Australia | data scientist visa sponsorship | 0
-linkedin | Budapest, Hungary | data analyst visa sponsorship | 10 (cut short: blocked)
+linkedin | Budapest, Hungary | data analyst visa sponsorship | 48
 indeed | New Zealand | strategy visa sponsorship | 2
-linkedin | Prague, Czechia | AI product manager visa sponsorship | 8
-indeed | Pakistan | MIS | 13
-linkedin | Canada | data scientist visa sponsorship | 10 (cut short: blocked)
+linkedin | Prague, Czechia | AI product manager visa sponsorship | 6
+indeed | Pakistan | MIS | 12
+linkedin | Canada | data scientist visa sponsorship | BLOCKED (will retry)
 indeed | Pakistan | growth | 100
-linkedin | New Zealand | data analyst visa sponsorship | 35
-indeed | Lahore | power bi | 2
-linkedin | Lahore, Pakistan | data analyst | 20 (cut short: blocked)
-indeed | Lahore | business operations | 53
-linkedin | Lahore, Pakistan | power bi | 50
+linkedin | New Zealand | data analyst visa sponsorship | 33
+indeed | Lahore | power bi | 1
+linkedin | Lahore, Pakistan | data analyst | BLOCKED (will retry)
+indeed | Lahore | business operations | 54
+linkedin | Lahore, Pakistan | power bi | 10 (cut short: blocked)
 indeed | Lahore | lecturer | 1
-linkedin | Lahore, Pakistan | business planning | 40 (cut short: blocked)
-indeed | Karachi | analytics manager | 7
-linkedin | Karachi, Pakistan | AI product | 5
-indeed | Karachi | CRM | 33
-linkedin | Karachi, Pakistan | head of data | 3
-indeed | Islamabad | business analyst | 6
+linkedin | Lahore, Pakistan | business planning | BLOCKED (will retry)
+indeed | Karachi | analytics manager | 10
+linkedin | Karachi, Pakistan | AI product | 6
+indeed | Karachi | CRM | 31
+linkedin | Karachi, Pakistan | head of data | 2
+indeed | Islamabad | business analyst | 7
 linkedin | Karachi, Pakistan | chief of staff | 6
-indeed | Islamabad | business planning | 15
-linkedin | Islamabad, Pakistan | assistant professor | BLOCKED (will retry)
-indeed | Islamabad | AI | 30
-linkedin | Islamabad, Pakistan | salesforce | 30
-indeed | United Arab Emirates | analytics manager | 12
-linkedin | Dubai, United Arab Emirates | revenue operations | 10 (cut short: blocked)
-indeed | Saudi Arabia | business analyst | 10
-linkedin | Abu Dhabi, United Arab Emirates | business intelligence | 30 (cut short: blocked)
-indeed | Saudi Arabia | AI specialist | 5
-linkedin | United Arab Emirates | data analyst | 90 (cut short: blocked)
-indeed | Qatar | business planning | 27
-linkedin | United Arab Emirates | power bi | 10 (cut short: blocked)
+indeed | Islamabad | business planning | 17
+linkedin | Islamabad, Pakistan | assistant professor | 3
+indeed | Islamabad | AI | 28
+linkedin | Islamabad, Pakistan | salesforce | 31
+indeed | United Arab Emirates | analytics manager | 11
+linkedin | Dubai, United Arab Emirates | revenue operations | 30 (cut short: blocked)
+indeed | Saudi Arabia | business analyst | 11
+linkedin | Abu Dhabi, United Arab Emirates | business intelligence | 10 (cut short: blocked)
+indeed | Saudi Arabia | AI specialist | 6
+linkedin | United Arab Emirates | data analyst | 10 (cut short: blocked)
+indeed | Qatar | business planning | 26
+linkedin | United Arab Emirates | power bi | 20 (cut short: blocked)
 indeed | Bahrain | power bi | 0
-linkedin | Riyadh, Saudi Arabia | analytics manager | 19
+linkedin | Riyadh, Saudi Arabia | analytics manager | 20 (cut short: blocked)
 indeed | Bahrain | lecturer | 0
 linkedin | Jeddah, Saudi Arabia | assistant professor | 0
 indeed | Oman | sales operations | 4
-linkedin: retrying 3 blocked searches after a 90 second wait
-linkedin | Kuwait | sales operations | 11 (retry)
-linkedin | Ireland | AI product manager visa sponsorship | 20 (retry) (cut short: blocked)
-linkedin | Islamabad, Pakistan | assistant professor | 4 (retry)
+linkedin | Saudi Arabia | lecturer | 17
+indeed | Kuwait | analytics manager | 0
+linkedin: retrying 6 blocked searches after a 90 second wait
+linkedin | Bahrain | strategy and planning | 10 (retry) (cut short: blocked)
+linkedin | Egypt | business intelligence | 20 (retry) (cut short: blocked)
+linkedin | Ireland | AI product manager visa sponsorship | 10 (retry) (cut short: blocked)
+linkedin | Canada | data scientist visa sponsorship | 30 (retry) (cut short: blocked)
+linkedin | Lahore, Pakistan | data analyst | 10 (retry) (cut short: blocked)
+linkedin | Lahore, Pakistan | business planning | 40 (retry) (cut short: blocked)
 discovered employers | added | 7161
 workday | altusgroup | FAILED: 429 Client Error: Too Many Requests for url: https://altusgroup.wd3.myworkdayjobs.com/wday/cxs/altus
 workday | atriumhospitality | FAILED: 429 Client Error: Too Many Requests for url: https://atriumhospitality.wd5.myworkdayjobs.com/wday/cx
@@ -85,7 +88,6 @@ workday | cir | FAILED: 429 Client Error: Too Many Requests for url: https://cir
 workday | cogeco | FAILED: 429 Client Error: Too Many Requests for url: https://cogeco.wd3.myworkdayjobs.com/wday/cxs/cogeco/Co
 workday | covetrus | FAILED: 429 Client Error: Too Many Requests for url: https://covetrus.wd5.myworkdayjobs.com/wday/cxs/covetru
 workday | edwards | FAILED: 429 Client Error: Too Many Requests for url: https://edwards.wd5.myworkdayjobs.com/wday/cxs/edwards/
-workday | erstebp | FAILED: 429 Client Error: Too Many Requests for url: https://erstebp.wd502.myworkdayjobs.com/wday/cxs/ersteb
 workday | fis | FAILED: 429 Client Error: Too Many Requests for url: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJo
 workday | fvtc | FAILED: 429 Client Error: Too Many Requests for url: https://fvtc.wd1.myworkdayjobs.com/wday/cxs/fvtc/FVTC/j
 workday | georgetown | FAILED: 429 Client Error: Too Many Requests for url: https://georgetown.wd1.myworkdayjobs.com/wday/cxs/georg
@@ -99,6 +101,7 @@ workday | mango | FAILED: 429 Client Error: Too Many Requests for url: https://m
 workday | medivet | FAILED: 429 Client Error: Too Many Requests for url: https://medivet.wd3.myworkdayjobs.com/wday/cxs/medivet/
 workday | mksinst | FAILED: 429 Client Error: Too Many Requests for url: https://mksinst.wd1.myworkdayjobs.com/wday/cxs/mksinst/
 workday | mysrhs | FAILED: 429 Client Error: Too Many Requests for url: https://mysrhs.wd108.myworkdayjobs.com/wday/cxs/mysrhs/
+workday | nordstrom | FAILED: 429 Client Error: Too Many Requests for url: https://nordstrom.wd501.myworkdayjobs.com/wday/cxs/nord
 workday | otis | FAILED: 429 Client Error: Too Many Requests for url: https://otis.wd504.myworkdayjobs.com/wday/cxs/otis/REC_
 workday | puma | FAILED: 429 Client Error: Too Many Requests for url: https://puma.wd502.myworkdayjobs.com/wday/cxs/puma/Work
 workday | sabre | FAILED: 429 Client Error: Too Many Requests for url: https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/Sabr
@@ -110,99 +113,99 @@ workday | toryburch | FAILED: 429 Client Error: Too Many Requests for url: https
 workday | ultra | FAILED: 429 Client Error: Too Many Requests for url: https://ultra.wd3.myworkdayjobs.com/wday/cxs/ultra/um-c
 workday | visa | FAILED: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_E
 workday | wiley | FAILED: 429 Client Error: Too Many Requests for url: https://wiley.wd1.myworkdayjobs.com/wday/cxs/wiley/wile
-ashby | 131 employers | 3821
+ashby | 131 employers | 3833
 bamboohr | 7 employers | 58
-breezy | 3 employers | 241
-greenhouse | 158 employers | 8573
-icims | 17 employers | 1125
+breezy | 3 employers | 242
+greenhouse | 158 employers | 8550
+icims | 17 employers | 1112
 lever | 8 employers | 691
-oracle | 41 employers | 12154
-personio | 90 employers | 1599
-pinpoint | 5 employers | 490
-recruitee | 33 employers | 935
-smartrecruiters | 39 employers | 7650
-successfactors | 23 employers | 6073
-taleo | 7 employers | 1092
-teamtailor | 20 employers | 274
-workable | 95 employers | 6066
-workday | 43 employers | 470
-remoteok | 8
-weworkremotely | 76
+oracle | 41 employers | 12146
+personio | 90 employers | 1601
+pinpoint | 5 employers | 493
+recruitee | 33 employers | 934
+smartrecruiters | 39 employers | 7654
+successfactors | 23 employers | 6054
+taleo | 7 employers | 865
+teamtailor | 20 employers | 276
+workable | 95 employers | 6091
+workday | 43 employers | 544
+remoteok | 11
+weworkremotely | 86
 locations | missing 4 | looked up 4 | found 3
-checks | descriptions opened 90 | {"dropped earlier": 89, "visa unclear (no mention)": 34, "visa ruled out": 1, "visa unclear (ad unreadable)": 41}
---- search runner 2/10 (24.9 min)
-indeed | Poland | revenue operations visa sponsorship | 0
-linkedin | Saudi Arabia | assistant professor | 7
+checks | descriptions opened 90 | {"dropped earlier": 91, "visa unclear (no mention)": 33, "visa unclear (ad unreadable)": 36}
+--- search runner 2/10 (24.0 min)
 indeed | Hungary | data analyst relocation | 0
-linkedin | Qatar | lecturer | 10 (cut short: blocked)
+linkedin | Qatar | lecturer | BLOCKED (will retry)
 indeed | Portugal | data analyst visa sponsorship | 0
-linkedin | Bahrain | data scientist | 12
-indeed | Canada | business intelligence visa sponsorship | 14
-linkedin | Oman | strategy and planning | BLOCKED (will retry)
+linkedin | Bahrain | data scientist | 11
+indeed | Canada | business intelligence visa sponsorship | 9
+linkedin | Oman | strategy and planning | 10 (cut short: blocked)
 indeed | Australia | revenue operations visa sponsorship | 0
-linkedin | Kuwait | AI product | 6
-indeed | New Zealand | data analyst relocation | 2
-linkedin | Jordan | sales operations | 29
-indeed | Pakistan | data analyst | 23
-linkedin | Egypt | revenue operations | 40 (cut short: blocked)
+linkedin | Kuwait | AI product | 7
+indeed | New Zealand | data analyst relocation | 1
+linkedin | Jordan | sales operations | 20 (cut short: blocked)
+indeed | Pakistan | data analyst | 24
+linkedin | Egypt | revenue operations | 10 (cut short: blocked)
 indeed | Pakistan | strategy | 100
-linkedin | Istanbul, Türkiye | business intelligence | BLOCKED (will retry)
-indeed | Pakistan | operations analyst | 13
-linkedin | Kuala Lumpur, Malaysia | data scientist | 30 (cut short: blocked)
-indeed | Lahore | data analytics | 12
-linkedin | Tokyo, Japan | revenue operations visa sponsorship | 20 (cut short: blocked)
-indeed | Lahore | revenue operations | 12
-linkedin | United Kingdom | business intelligence visa sponsorship | BLOCKED (will retry)
+linkedin | Istanbul, Türkiye | business intelligence | 50
+indeed | Pakistan | operations analyst | 16
+linkedin | Kuala Lumpur, Malaysia | data scientist | 10 (cut short: blocked)
+indeed | Lahore | data analytics | 13
+linkedin | Tokyo, Japan | revenue operations visa sponsorship | 30 (cut short: blocked)
+indeed | Lahore | revenue operations | 13
+linkedin | United Kingdom | business intelligence visa sponsorship | 10 (cut short: blocked)
 indeed | Lahore | assistant professor | 0
-linkedin | Ireland | strategy visa sponsorship | BLOCKED (will retry)
+linkedin | Ireland | strategy visa sponsorship | 30 (cut short: blocked)
 indeed | Karachi | product analyst | 3
-linkedin | Netherlands | revenue operations visa sponsorship | 50
+linkedin | Netherlands | revenue operations visa sponsorship | BLOCKED (will retry)
 indeed | Karachi | pricing analyst | 0
-linkedin | Budapest, Hungary | business intelligence visa sponsorship | 38
-indeed | Islamabad | business intelligence | 8
-linkedin | Prague, Czechia | strategy visa sponsorship | BLOCKED (will retry)
-indeed | Islamabad | strategy and operations | 18
-linkedin | Canada | revenue operations visa sponsorship | 50
-indeed | Islamabad | AI product | 13
-linkedin | New Zealand | business intelligence visa sponsorship | BLOCKED (will retry)
+linkedin | Budapest, Hungary | business intelligence visa sponsorship | BLOCKED (will retry)
+indeed | Islamabad | business intelligence | 9
+linkedin | Prague, Czechia | strategy visa sponsorship | 30 (cut short: blocked)
+indeed | Islamabad | strategy and operations | 17
+linkedin | Canada | revenue operations visa sponsorship | 40 (cut short: blocked)
+indeed | Islamabad | AI product | 14
+linkedin | New Zealand | business intelligence visa sponsorship | 10 (cut short: blocked)
 indeed | United Arab Emirates | strategy | 100
-linkedin | Lahore, Pakistan | business intelligence | 10 (cut short: blocked)
-indeed | Saudi Arabia | business intelligence | 10
-linkedin | Lahore, Pakistan | business analyst | 34
+linkedin | Lahore, Pakistan | business intelligence | 19
+indeed | Saudi Arabia | business intelligence | 9
+linkedin | Lahore, Pakistan | business analyst | 38
 indeed | Saudi Arabia | pricing analyst | 0
-linkedin | Lahore, Pakistan | pricing analyst | 18
-indeed | Qatar | revenue operations | 14
-linkedin | Karachi, Pakistan | strategy and planning | 50
+linkedin | Lahore, Pakistan | pricing analyst | BLOCKED (will retry)
+indeed | Qatar | revenue operations | 11
+linkedin | Karachi, Pakistan | strategy and planning | BLOCKED (will retry)
 indeed | Bahrain | data scientist | 0
-linkedin | Karachi, Pakistan | BI developer | 8
+linkedin | Karachi, Pakistan | BI developer | 6
 indeed | Oman | data analyst | 0
-linkedin | Karachi, Pakistan | operations analyst | 20 (cut short: blocked)
+linkedin | Karachi, Pakistan | operations analyst | 10 (cut short: blocked)
 indeed | Oman | AI product | 1
-linkedin | Islamabad, Pakistan | analytics manager | 8
-indeed | Kuwait | strategy | 4
-linkedin | Islamabad, Pakistan | AI specialist | BLOCKED (will retry)
-indeed | Egypt | business intelligence | 10
-linkedin | Dubai, United Arab Emirates | sales operations | 50 (cut short: blocked)
+linkedin | Islamabad, Pakistan | analytics manager | 7
+indeed | Kuwait | strategy | 2
+linkedin | Islamabad, Pakistan | AI specialist | 9
+indeed | Egypt | business intelligence | 8
+linkedin | Dubai, United Arab Emirates | sales operations | BLOCKED (will retry)
 indeed | Egypt | pricing analyst | 0
 linkedin | Abu Dhabi, United Arab Emirates | revenue operations | 10 (cut short: blocked)
-indeed | Malaysia | data analyst | 31
-linkedin | United Arab Emirates | business intelligence | 30 (cut short: blocked)
+indeed | Malaysia | data analyst | 33
+linkedin | United Arab Emirates | business intelligence | 40 (cut short: blocked)
 indeed | Singapore | business intelligence | 100
-linkedin | Riyadh, Saudi Arabia | data analyst | 30 (cut short: blocked)
+linkedin | Riyadh, Saudi Arabia | data analyst | 20 (cut short: blocked)
 indeed | Japan | revenue operations visa sponsorship | 2
-linkedin | Riyadh, Saudi Arabia | power bi | 40 (cut short: blocked)
+linkedin | Riyadh, Saudi Arabia | power bi | 10 (cut short: blocked)
 indeed | UK | data analyst relocation | 3
-linkedin | Jeddah, Saudi Arabia | analytics manager | 8
+linkedin | Jeddah, Saudi Arabia | analytics manager | BLOCKED (will retry)
 indeed | Germany | data analyst visa sponsorship | 0
+linkedin | Saudi Arabia | assistant professor | 5
 indeed | Netherlands | business intelligence visa sponsorship | 0
+indeed | Poland | revenue operations visa sponsorship | 0
 linkedin: retrying 7 blocked searches after a 90 second wait
-linkedin | Oman | strategy and planning | 10 (retry) (cut short: blocked)
-linkedin | Istanbul, Türkiye | business intelligence | 10 (retry) (cut short: blocked)
-linkedin | United Kingdom | business intelligence visa sponsorship | BLOCKED again
-linkedin | Ireland | strategy visa sponsorship | BLOCKED again
-linkedin | Prague, Czechia | strategy visa sponsorship | 20 (retry) (cut short: blocked)
-linkedin | New Zealand | business intelligence visa sponsorship | 35 (retry)
-linkedin | Islamabad, Pakistan | AI specialist | 19 (retry)
+linkedin | Qatar | lecturer | BLOCKED again
+linkedin | Netherlands | revenue operations visa sponsorship | BLOCKED again
+linkedin | Budapest, Hungary | business intelligence visa sponsorship | 37 (retry)
+linkedin | Lahore, Pakistan | pricing analyst | BLOCKED again
+linkedin | Karachi, Pakistan | strategy and planning | 20 (retry) (cut short: blocked)
+linkedin | Dubai, United Arab Emirates | sales operations | BLOCKED again
+linkedin | Jeddah, Saudi Arabia | analytics manager | 7 (retry)
 discovered employers | added | 7161
 workday | amat | FAILED: 429 Client Error: Too Many Requests for url: https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/extern
 workday | bestbuycanada | FAILED: 429 Client Error: Too Many Requests for url: https://bestbuycanada.wd3.myworkdayjobs.com/wday/cxs/be
@@ -216,15 +219,14 @@ workday | esab | FAILED: 429 Client Error: Too Many Requests for url: https://es
 workday | gadventures | FAILED: 429 Client Error: Too Many Requests for url: https://gadventures.wd3.myworkdayjobs.com/wday/cxs/gadv
 workday | ghr | FAILED: 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/us-empls
 workday | gvmh | FAILED: 429 Client Error: Too Many Requests for url: https://gvmh.wd504.myworkdayjobs.com/wday/cxs/gvmh/GVMH
+workday | hengeler | FAILED: 429 Client Error: Too Many Requests for url: https://hengeler.wd502.myworkdayjobs.com/wday/cxs/henge
 workday | huntelec | FAILED: 429 Client Error: Too Many Requests for url: https://huntelec.wd501.myworkdayjobs.com/wday/cxs/hunte
 workday | ingredion | FAILED: 429 Client Error: Too Many Requests for url: https://ingredion.wd1.myworkdayjobs.com/wday/cxs/ingred
 workday | jll | FAILED: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/JLLCaree
 workday | levistraussandco | FAILED: 429 Client Error: Too Many Requests for url: https://levistraussandco.wd5.myworkdayjobs.com/wday/cxs
-workday | marathonhealth | FAILED: 429 Client Error: Too Many Requests for url: https://marathonhealth.wd501.myworkdayjobs.com/wday/cxs
 workday | medline | FAILED: 429 Client Error: Too Many Requests for url: https://medline.wd5.myworkdayjobs.com/wday/cxs/medline/
 workday | mlse | FAILED: 429 Client Error: Too Many Requests for url: https://mlse.wd3.myworkdayjobs.com/wday/cxs/mlse/MLSE/j
 workday | naic | FAILED: 429 Client Error: Too Many Requests for url: https://naic.wd115.myworkdayjobs.com/wday/cxs/naic/NAIC
-workday | normet | FAILED: 429 Client Error: Too Many Requests for url: https://normet.wd502.myworkdayjobs.com/wday/cxs/normet/
 workday | pillsburylaw | FAILED: 429 Client Error: Too Many Requests for url: https://pillsburylaw.wd5.myworkdayjobs.com/wday/cxs/pil
 workday | pwc | FAILED: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/global_c
 workday | rbc | FAILED: 429 Client Error: Too Many Requests for url: https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/external
@@ -233,231 +235,234 @@ workday | solera | FAILED: 429 Client Error: Too Many Requests for url: https://
 workday | storaenso | FAILED: 429 Client Error: Too Many Requests for url: https://storaenso.wd502.myworkdayjobs.com/wday/cxs/stor
 workday | syneoshealth | FAILED: 429 Client Error: Too Many Requests for url: https://syneoshealth.wd12.myworkdayjobs.com/wday/cxs/sy
 workday | trekbikes | FAILED: 429 Client Error: Too Many Requests for url: https://trekbikes.wd1.myworkdayjobs.com/wday/cxs/trekbi
+workday | vrtx | FAILED: 429 Client Error: Too Many Requests for url: https://vrtx.wd501.myworkdayjobs.com/wday/cxs/vrtx/vert
 workday | wk | FAILED: 429 Client Error: Too Many Requests for url: https://wk.wd3.myworkdayjobs.com/wday/cxs/wk/External/j
-ashby | 130 employers | 3619
-bamboohr | 8 employers | 47
-breezy | 3 employers | 7
-greenhouse | 158 employers | 9223
-icims | 17 employers | 1472
+ashby | 130 employers | 3625
+bamboohr | 8 employers | 48
+breezy | 3 employers | 6
+greenhouse | 158 employers | 9235
+icims | 17 employers | 1473
 lever | 8 employers | 83
-oracle | 41 employers | 10786
-personio | 89 employers | 960
-pinpoint | 6 employers | 102
+oracle | 41 employers | 10813
+personio | 89 employers | 961
+pinpoint | 6 employers | 100
 recruitee | 33 employers | 1166
 smartrecruiters | 39 employers | 4940
-successfactors | 23 employers | 4730
-taleo | 6 employers | 588
+successfactors | 23 employers | 4733
+taleo | 6 employers | 364
 teamtailor | 21 employers | 282
-workable | 95 employers | 6463
-workday | 43 employers | 761
+workable | 95 employers | 6467
+workday | 43 employers | 756
 remotive | 40
-himalayas | 24
-jobicy | 1
+himalayas | 35
+jobicy | 3
 workingnomads | 11
 arbeitnow | 900
-locations | missing 12 | looked up 12 | found 4
-checks | descriptions opened 90 | {"dropped earlier": 52, "visa unclear (no mention)": 85, "visa ruled out": 1}
---- search runner 3/10 (27.9 min)
-indeed | Poland | strategy visa sponsorship | 0
-linkedin | Saudi Arabia | analytics manager | 47
+locations | missing 8 | looked up 8 | found 2
+checks | descriptions opened 90 | {"dropped earlier": 53, "visa unclear (no mention)": 77}
+--- search runner 3/10 (26.3 min)
 indeed | Hungary | AI product visa sponsorship | 0
 linkedin | Qatar | assistant professor | BLOCKED (will retry)
 indeed | Portugal | business analyst visa sponsorship | 0
-linkedin | Bahrain | lecturer | 4
+linkedin | Bahrain | lecturer | 2
 indeed | Canada | data scientist visa sponsorship | 0
 linkedin | Oman | data scientist | 6
-indeed | Australia | strategy visa sponsorship | 40
+indeed | Australia | strategy visa sponsorship | 43
 linkedin | Kuwait | strategy and planning | BLOCKED (will retry)
 indeed | New Zealand | AI product visa sponsorship | 0
 linkedin | Jordan | AI product | 3
-indeed | Pakistan | business analyst | 22
-linkedin | Egypt | sales operations | 80 (cut short: blocked)
-indeed | Pakistan | business planning | 88
-linkedin | Istanbul, Türkiye | revenue operations | BLOCKED (will retry)
+indeed | Pakistan | business analyst | 25
+linkedin | Egypt | sales operations | BLOCKED (will retry)
+indeed | Pakistan | business planning | 91
+linkedin | Istanbul, Türkiye | revenue operations | 20 (cut short: blocked)
 indeed | Pakistan | AI | 100
-linkedin | Singapore | data analyst | 50
+linkedin | Singapore | data analyst | BLOCKED (will retry)
 indeed | Lahore | data scientist | 0
-linkedin | Tokyo, Japan | AI product manager visa sponsorship | 29
-indeed | Lahore | sales operations | 31
-linkedin | United Kingdom | data scientist visa sponsorship | BLOCKED (will retry)
+linkedin | Tokyo, Japan | AI product manager visa sponsorship | 38
+indeed | Lahore | sales operations | 36
+linkedin | United Kingdom | data scientist visa sponsorship | 10 (cut short: blocked)
 indeed | Lahore | trainer | 0
 linkedin | Germany | data analyst visa sponsorship | 10 (cut short: blocked)
-indeed | Karachi | MIS | 6
-linkedin | Netherlands | AI product manager visa sponsorship | 40 (cut short: blocked)
+indeed | Karachi | MIS | 4
+linkedin | Netherlands | AI product manager visa sponsorship | 50
 indeed | Karachi | growth | 100
-linkedin | Budapest, Hungary | data scientist visa sponsorship | BLOCKED (will retry)
-indeed | Islamabad | power bi | 1
-linkedin | Lisbon, Portugal | data analyst visa sponsorship | 15
-indeed | Islamabad | business operations | 33
+linkedin | Budapest, Hungary | data scientist visa sponsorship | 16
+indeed | Islamabad | power bi | 2
+linkedin | Lisbon, Portugal | data analyst visa sponsorship | BLOCKED (will retry)
+indeed | Islamabad | business operations | 36
 linkedin | Canada | AI product manager visa sponsorship | BLOCKED (will retry)
 indeed | Islamabad | lecturer | 0
 linkedin | New Zealand | data scientist visa sponsorship | 20 (cut short: blocked)
-indeed | United Arab Emirates | business planning | 87
-linkedin | Lahore, Pakistan | revenue operations | 16
+indeed | United Arab Emirates | business planning | 80
+linkedin | Lahore, Pakistan | revenue operations | 17
 indeed | Saudi Arabia | power bi | 9
-linkedin | Lahore, Pakistan | data analytics | BLOCKED (will retry)
+linkedin | Lahore, Pakistan | data analytics | 35
 indeed | Saudi Arabia | lecturer | 0
-linkedin | Lahore, Pakistan | growth analyst | 26
-indeed | Qatar | sales operations | 22
-linkedin | Karachi, Pakistan | data scientist | BLOCKED (will retry)
+linkedin | Lahore, Pakistan | growth analyst | 20 (cut short: blocked)
+indeed | Qatar | sales operations | 17
+linkedin | Karachi, Pakistan | data scientist | 10
 indeed | Bahrain | analytics manager | 0
-linkedin | Karachi, Pakistan | strategy manager | 10 (cut short: blocked)
+linkedin | Karachi, Pakistan | strategy manager | 25
 indeed | Oman | business analyst | 0
-linkedin | Islamabad, Pakistan | data analyst | 39
+linkedin | Islamabad, Pakistan | data analyst | 20 (cut short: blocked)
 indeed | Oman | AI specialist | 0
 linkedin | Islamabad, Pakistan | power bi | 10 (cut short: blocked)
-indeed | Kuwait | business planning | 6
-linkedin | Islamabad, Pakistan | business planning | 20 (cut short: blocked)
-indeed | Egypt | power bi | 4
-linkedin | Dubai, United Arab Emirates | AI product | 45
+indeed | Kuwait | business planning | 2
+linkedin | Islamabad, Pakistan | business planning | 46
+indeed | Egypt | power bi | 3
+linkedin | Dubai, United Arab Emirates | AI product | BLOCKED (will retry)
 indeed | Egypt | lecturer | 1
-linkedin | Abu Dhabi, United Arab Emirates | sales operations | BLOCKED (will retry)
-indeed | Malaysia | business analyst | 45
-linkedin | United Arab Emirates | revenue operations | 30 (cut short: blocked)
+linkedin | Abu Dhabi, United Arab Emirates | sales operations | 27
+indeed | Malaysia | business analyst | 46
+linkedin | United Arab Emirates | revenue operations | 10 (cut short: blocked)
 indeed | Singapore | data scientist | 22
-linkedin | Riyadh, Saudi Arabia | business intelligence | 30 (cut short: blocked)
+linkedin | Riyadh, Saudi Arabia | business intelligence | 10 (cut short: blocked)
 indeed | Japan | strategy visa sponsorship | 1
-linkedin | Jeddah, Saudi Arabia | data analyst | BLOCKED (will retry)
-indeed | UK | AI product visa sponsorship | 20
-linkedin | Jeddah, Saudi Arabia | power bi | BLOCKED (will retry)
+linkedin | Jeddah, Saudi Arabia | data analyst | 17
+indeed | UK | AI product visa sponsorship | 21
+linkedin | Jeddah, Saudi Arabia | power bi | 10 (cut short: blocked)
 indeed | Germany | business analyst visa sponsorship | 0
+linkedin | Saudi Arabia | analytics manager | 40 (cut short: blocked)
 indeed | Netherlands | data scientist visa sponsorship | 0
-linkedin: retrying 11 blocked searches after a 90 second wait
-linkedin | Qatar | assistant professor | BLOCKED again
-linkedin | Kuwait | strategy and planning | 29 (retry)
-linkedin | Istanbul, Türkiye | revenue operations | 10 (retry) (cut short: blocked)
-linkedin | United Kingdom | data scientist visa sponsorship | 40 (retry) (cut short: blocked)
-linkedin | Budapest, Hungary | data scientist visa sponsorship | 10 (retry) (cut short: blocked)
-linkedin | Canada | AI product manager visa sponsorship | 49 (retry) (cut short: blocked)
-linkedin | Lahore, Pakistan | data analytics | 35 (retry)
-linkedin | Karachi, Pakistan | data scientist | 12 (retry)
-linkedin | Abu Dhabi, United Arab Emirates | sales operations | BLOCKED again
-linkedin | Jeddah, Saudi Arabia | data analyst | 20 (retry) (cut short: blocked)
-linkedin | Jeddah, Saudi Arabia | power bi | 20 (retry) (cut short: blocked)
+indeed | Poland | strategy visa sponsorship | 0
+linkedin: retrying 7 blocked searches after a 90 second wait
+linkedin | Qatar | assistant professor | 11 (retry)
+linkedin | Kuwait | strategy and planning | BLOCKED again
+linkedin | Egypt | sales operations | 20 (retry) (cut short: blocked)
+linkedin | Singapore | data analyst | 20 (retry) (cut short: blocked)
+linkedin | Lisbon, Portugal | data analyst visa sponsorship | 16 (retry)
+linkedin | Canada | AI product manager visa sponsorship | BLOCKED again
+linkedin | Dubai, United Arab Emirates | AI product | 20 (retry) (cut short: blocked)
 discovered employers | added | 7161
-workday | amcor | FAILED: 429 Client Error: Too Many Requests for url: https://amcor.wd5.myworkdayjobs.com/wday/cxs/amcor/amco
 workday | aviva | FAILED: 429 Client Error: Too Many Requests for url: https://aviva.wd1.myworkdayjobs.com/wday/cxs/aviva/exte
 workday | bestfriends | FAILED: 429 Client Error: Too Many Requests for url: https://bestfriends.wd1.myworkdayjobs.com/wday/cxs/best
 workday | brookfield | FAILED: 429 Client Error: Too Many Requests for url: https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brook
 workday | centrica | FAILED: 429 Client Error: Too Many Requests for url: https://centrica.wd3.myworkdayjobs.com/wday/cxs/centric
-workday | citi | FAILED: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/Citi_E
 workday | collectorsuniverse | FAILED: 429 Client Error: Too Many Requests for url: https://collectorsuniverse.wd1.myworkdayjobs.com/wday/c
 workday | delo | FAILED: 429 Client Error: Too Many Requests for url: https://delo.wd103.myworkdayjobs.com/wday/cxs/delo/DELO
 workday | elringklinger | FAILED: 429 Client Error: Too Many Requests for url: https://elringklinger.wd3.myworkdayjobs.com/wday/cxs/el
 workday | essentiahealth | FAILED: 429 Client Error: Too Many Requests for url: https://essentiahealth.wd1.myworkdayjobs.com/wday/cxs/e
+workday | ezcorp | FAILED: 429 Client Error: Too Many Requests for url: https://ezcorp.wd12.myworkdayjobs.com/wday/cxs/ezcorp/e
+workday | gafsgi | FAILED: 429 Client Error: Too Many Requests for url: https://gafsgi.wd5.myworkdayjobs.com/wday/cxs/gafsgi/BM
+workday | habitat | FAILED: 429 Client Error: Too Many Requests for url: https://habitat.wd12.myworkdayjobs.com/wday/cxs/habitat
 workday | hengeler | FAILED: 429 Client Error: Too Many Requests for url: https://hengeler.wd502.myworkdayjobs.com/wday/cxs/henge
 workday | icf | FAILED: 429 Client Error: Too Many Requests for url: https://icf.wd5.myworkdayjobs.com/wday/cxs/icf/ICFExter
+workday | insulet | FAILED: 429 Client Error: Too Many Requests for url: https://insulet.wd5.myworkdayjobs.com/wday/cxs/insulet/
 workday | jlp | FAILED: 429 Client Error: Too Many Requests for url: https://jlp.wd3.myworkdayjobs.com/wday/cxs/jlp/JLPjobs_
 workday | lgt | FAILED: 429 Client Error: Too Many Requests for url: https://lgt.wd3.myworkdayjobs.com/wday/cxs/lgt/lgtcurre
 workday | memorialhealth | FAILED: 429 Client Error: Too Many Requests for url: https://memorialhealth.wd108.myworkdayjobs.com/wday/cxs
+workday | nature | FAILED: 429 Client Error: Too Many Requests for url: https://nature.wd108.myworkdayjobs.com/wday/cxs/nature/
 workday | northeastern | FAILED: 429 Client Error: Too Many Requests for url: https://northeastern.wd1.myworkdayjobs.com/wday/cxs/nor
+workday | oxfordcorp | FAILED: 429 Client Error: Too Many Requests for url: https://oxfordcorp.wd108.myworkdayjobs.com/wday/cxs/oxf
 workday | pimco | FAILED: 429 Client Error: Too Many Requests for url: https://pimco.wd1.myworkdayjobs.com/wday/cxs/pimco/pimc
 workday | pzcussons | FAILED: 429 Client Error: Too Many Requests for url: https://pzcussons.wd3.myworkdayjobs.com/wday/cxs/pzcuss
+workday | recar | FAILED: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SL
 workday | saintfrancis | FAILED: 429 Client Error: Too Many Requests for url: https://saintfrancis.wd115.myworkdayjobs.com/wday/cxs/s
 workday | shi | FAILED: 429 Client Error: Too Many Requests for url: https://shi.wd12.myworkdayjobs.com/wday/cxs/shi/shicare
 workday | sonyglobal | FAILED: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyg
 workday | tempus | FAILED: 429 Client Error: Too Many Requests for url: https://tempus.wd5.myworkdayjobs.com/wday/cxs/tempus/Am
 workday | trumpf | FAILED: 429 Client Error: Too Many Requests for url: https://trumpf.wd3.myworkdayjobs.com/wday/cxs/trumpf/TR
 workday | vumc | FAILED: 429 Client Error: Too Many Requests for url: https://vumc.wd1.myworkdayjobs.com/wday/cxs/vumc/vumcca
-ashby | 130 employers | 4820
-bamboohr | 8 employers | 93
+workday | wmeimg | FAILED: 429 Client Error: Too Many Requests for url: https://wmeimg.wd1.myworkdayjobs.com/wday/cxs/wmeimg/WM
+ashby | 130 employers | 4818
+bamboohr | 8 employers | 92
 breezy | 3 employers | 46
-greenhouse | 158 employers | 7951
-icims | 17 employers | 1708
-lever | 8 employers | 291
-oracle | 41 employers | 11037
+greenhouse | 158 employers | 7942
+icims | 17 employers | 1702
+lever | 8 employers | 289
+oracle | 41 employers | 11022
 personio | 89 employers | 1134
-pinpoint | 6 employers | 192
-recruitee | 33 employers | 845
-smartrecruiters | 39 employers | 7323
-successfactors | 23 employers | 4168
+pinpoint | 6 employers | 194
+recruitee | 33 employers | 843
+smartrecruiters | 39 employers | 7319
+successfactors | 23 employers | 4182
 taleo | 6 employers | 376
 teamtailor | 21 employers | 192
-workable | 95 employers | 4906
-workday | 43 employers | 513
-rozee | FAILED: HTTP Error 403: 
+workable | 95 employers | 4912
+workday | 43 employers | 494
+rozee | sitemap jobs in window 2432 | title matches 35 | opened 35
 gulftalent | FAILED: HTTP Error 403: 
-locations | missing 7 | looked up 7 | found 4
-checks | descriptions opened 90 | {"dropped earlier": 9, "visa unclear (no mention)": 83, "visa unclear (ad unreadable)": 44}
---- search runner 4/10 (26.2 min)
-indeed | Oman | pricing analyst | 0
-linkedin | Saudi Arabia | power bi | 40 (cut short: blocked)
-indeed | Kuwait | revenue operations | 1
-linkedin | Qatar | analytics manager | 20 (cut short: blocked)
+locations | missing 6 | looked up 6 | found 3
+checks | descriptions opened 90 | {"dropped earlier": 8, "visa unclear (no mention)": 87, "visa ruled out": 1, "visa unclear (ad unreadable)": 33}
+--- search runner 4/10 (25.7 min)
+indeed | Kuwait | revenue operations | 0
+linkedin | Qatar | analytics manager | 10 (cut short: blocked)
 indeed | Egypt | data scientist | 1
-linkedin | Bahrain | assistant professor | BLOCKED (will retry)
+linkedin | Bahrain | assistant professor | 0
 indeed | Turkey | data analyst visa sponsorship | 0
 linkedin | Oman | lecturer | 1
-indeed | Malaysia | business intelligence | 66
-linkedin | Kuwait | data scientist | 8
+indeed | Malaysia | business intelligence | 60
+linkedin | Kuwait | data scientist | 9
 indeed | Singapore | revenue operations | 100
-linkedin | Jordan | strategy and planning | BLOCKED (will retry)
+linkedin | Jordan | strategy and planning | 10 (cut short: blocked)
 indeed | Japan | data analyst relocation | 0
 linkedin | Egypt | AI product | 20 (cut short: blocked)
 indeed | Ireland | data analyst visa sponsorship | 2
-linkedin | Istanbul, Türkiye | AI product | BLOCKED (will retry)
+linkedin | Istanbul, Türkiye | AI product | 10 (cut short: blocked)
 indeed | Germany | business intelligence visa sponsorship | 1
-linkedin | Singapore | business intelligence | 10 (cut short: blocked)
+linkedin | Singapore | business intelligence | 20 (cut short: blocked)
 indeed | Netherlands | revenue operations visa sponsorship | 0
 linkedin | Tokyo, Japan | strategy visa sponsorship | BLOCKED (will retry)
 indeed | Poland | data analyst relocation | 0
-linkedin | United Kingdom | revenue operations visa sponsorship | BLOCKED (will retry)
+linkedin | United Kingdom | revenue operations visa sponsorship | 20 (cut short: blocked)
 indeed | Czech Republic | data analyst visa sponsorship | 0
-linkedin | Germany | business intelligence visa sponsorship | 30 (cut short: blocked)
+linkedin | Germany | business intelligence visa sponsorship | BLOCKED (will retry)
 indeed | Portugal | business intelligence visa sponsorship | 0
-linkedin | Netherlands | strategy visa sponsorship | 10 (cut short: blocked)
-indeed | Canada | revenue operations visa sponsorship | 3
-linkedin | Budapest, Hungary | revenue operations visa sponsorship | 15
+linkedin | Netherlands | strategy visa sponsorship | BLOCKED (will retry)
+indeed | Canada | revenue operations visa sponsorship | 2
+linkedin | Budapest, Hungary | revenue operations visa sponsorship | 14
 indeed | Australia | data analyst relocation | 0
-linkedin | Lisbon, Portugal | business intelligence visa sponsorship | 13
-indeed | Pakistan | business intelligence | 30
+linkedin | Lisbon, Portugal | business intelligence visa sponsorship | 15
+indeed | Pakistan | business intelligence | 26
 linkedin | Canada | strategy visa sponsorship | 50
-indeed | Pakistan | strategy and operations | 66
+indeed | Pakistan | strategy and operations | 67
 linkedin | New Zealand | revenue operations visa sponsorship | BLOCKED (will retry)
-indeed | Pakistan | AI product | 46
-linkedin | Lahore, Pakistan | sales operations | 20 (cut short: blocked)
+indeed | Pakistan | AI product | 51
+linkedin | Lahore, Pakistan | sales operations | 50
 indeed | Lahore | machine learning | 1
-linkedin | Lahore, Pakistan | product analyst | 12
-indeed | Lahore | salesforce | 6
-linkedin | Lahore, Pakistan | MIS | 10 (cut short: blocked)
+linkedin | Lahore, Pakistan | product analyst | 10 (cut short: blocked)
+indeed | Lahore | salesforce | 9
+linkedin | Lahore, Pakistan | MIS | 40 (cut short: blocked)
 indeed | Karachi | data analyst | 8
-linkedin | Karachi, Pakistan | lecturer | 4
-indeed | Karachi | strategy | 56
-linkedin | Karachi, Pakistan | corporate planning | 30 (cut short: blocked)
+linkedin | Karachi, Pakistan | lecturer | BLOCKED (will retry)
+indeed | Karachi | strategy | 62
+linkedin | Karachi, Pakistan | corporate planning | BLOCKED (will retry)
 indeed | Karachi | operations analyst | 6
-linkedin | Islamabad, Pakistan | business intelligence | 17
-indeed | Islamabad | data analytics | 10
-linkedin | Islamabad, Pakistan | business analyst | 10 (cut short: blocked)
+linkedin | Islamabad, Pakistan | business intelligence | 16
+indeed | Islamabad | data analytics | 11
+linkedin | Islamabad, Pakistan | business analyst | BLOCKED (will retry)
 indeed | Islamabad | revenue operations | 9
 linkedin | Islamabad, Pakistan | pricing analyst | BLOCKED (will retry)
-indeed | Islamabad | assistant professor | 12
-linkedin | Dubai, United Arab Emirates | strategy and planning | BLOCKED (will retry)
-indeed | United Arab Emirates | revenue operations | 33
-linkedin | Abu Dhabi, United Arab Emirates | AI product | 25
-indeed | Saudi Arabia | data scientist | 4
-linkedin | United Arab Emirates | sales operations | 79 (cut short: blocked)
+indeed | Islamabad | assistant professor | 1
+linkedin | Dubai, United Arab Emirates | strategy and planning | 10 (cut short: blocked)
+indeed | United Arab Emirates | revenue operations | 26
+linkedin | Abu Dhabi, United Arab Emirates | AI product | 10 (cut short: blocked)
+indeed | Saudi Arabia | data scientist | 3
+linkedin | United Arab Emirates | sales operations | 20 (cut short: blocked)
 indeed | Qatar | data analyst | 6
 linkedin | Riyadh, Saudi Arabia | revenue operations | 10 (cut short: blocked)
-indeed | Qatar | AI product | 4
-linkedin | Jeddah, Saudi Arabia | business intelligence | 22
+indeed | Qatar | AI product | 2
+linkedin | Jeddah, Saudi Arabia | business intelligence | BLOCKED (will retry)
 indeed | Bahrain | strategy | 7
 linkedin | Saudi Arabia | data analyst | 20 (cut short: blocked)
 indeed | Oman | business intelligence | 1
-linkedin: retrying 8 blocked searches after a 90 second wait
-linkedin | Bahrain | assistant professor | 0 (retry)
-linkedin | Jordan | strategy and planning | BLOCKED again
-linkedin | Istanbul, Türkiye | AI product | 30 (retry) (cut short: blocked)
-linkedin | Tokyo, Japan | strategy visa sponsorship | BLOCKED again
-linkedin | United Kingdom | revenue operations visa sponsorship | 50 (retry)
-linkedin | New Zealand | revenue operations visa sponsorship | 8 (retry)
-linkedin | Islamabad, Pakistan | pricing analyst | 10 (retry)
-linkedin | Dubai, United Arab Emirates | strategy and planning | BLOCKED again
+linkedin | Saudi Arabia | power bi | 60 (cut short: blocked)
+indeed | Oman | pricing analyst | 0
+linkedin: retrying 9 blocked searches after a 90 second wait
+linkedin | Tokyo, Japan | strategy visa sponsorship | 20 (retry) (cut short: blocked)
+linkedin | Germany | business intelligence visa sponsorship | 20 (retry) (cut short: blocked)
+linkedin | Netherlands | strategy visa sponsorship | BLOCKED again
+linkedin | New Zealand | revenue operations visa sponsorship | BLOCKED again
+linkedin | Karachi, Pakistan | lecturer | 4 (retry)
+linkedin | Karachi, Pakistan | corporate planning | 32 (retry)
+linkedin | Islamabad, Pakistan | business analyst | BLOCKED again
+linkedin | Islamabad, Pakistan | pricing analyst | BLOCKED again
+linkedin | Jeddah, Saudi Arabia | business intelligence | 14 (retry)
 discovered employers | added | 7161
-workday | akumincorp | FAILED: 429 Client Error: Too Many Requests for url: https://akumincorp.wd5.myworkdayjobs.com/wday/cxs/akumi
 workday | americanredcross | FAILED: 429 Client Error: Too Many Requests for url: https://americanredcross.wd1.myworkdayjobs.com/wday/cxs
 workday | awg | FAILED: 429 Client Error: Too Many Requests for url: https://awg.wd3.myworkdayjobs.com/wday/cxs/awg/AW/jobs
 workday | bishopfleming | FAILED: 429 Client Error: Too Many Requests for url: https://bishopfleming.wd3.myworkdayjobs.com/wday/cxs/bi
-workday | burkert | FAILED: 429 Client Error: Too Many Requests for url: https://burkert.wd502.myworkdayjobs.com/wday/cxs/burker
+workday | centricsoftware | FAILED: 429 Client Error: Too Many Requests for url: https://centricsoftware.wd501.myworkdayjobs.com/wday/cx
 workday | clarionhg | FAILED: 429 Client Error: Too Many Requests for url: https://clarionhg.wd3.myworkdayjobs.com/wday/cxs/clario
 workday | crosscountrymortgage | FAILED: 429 Client Error: Too Many Requests for url: https://crosscountrymortgage.wd1.myworkdayjobs.com/wday
 workday | demegroup | FAILED: 429 Client Error: Too Many Requests for url: https://demegroup.wd3.myworkdayjobs.com/wday/cxs/demegr
@@ -468,18 +473,17 @@ workday | flir | FAILED: 429 Client Error: Too Many Requests for url: https://fl
 workday | Galileo | FAILED: 429 Client Error: Too Many Requests for url: https://galileo.wd3.myworkdayjobs.com/wday/cxs/galileo/
 workday | globelife | FAILED: 429 Client Error: Too Many Requests for url: https://globelife.wd5.myworkdayjobs.com/wday/cxs/globel
 workday | hagerty | FAILED: 429 Client Error: Too Many Requests for url: https://hagerty.wd5.myworkdayjobs.com/wday/cxs/hagerty/
-workday | hengeler | FAILED: 429 Client Error: Too Many Requests for url: https://hengeler.wd502.myworkdayjobs.com/wday/cxs/henge
 workday | iff | FAILED: 429 Client Error: Too Many Requests for url: https://iff.wd5.myworkdayjobs.com/wday/cxs/iff/IFF_Care
 workday | intapp | FAILED: 429 Client Error: Too Many Requests for url: https://intapp.wd1.myworkdayjobs.com/wday/cxs/intapp/in
 workday | Jotun | FAILED: 429 Client Error: Too Many Requests for url: https://jotun.wd3.myworkdayjobs.com/wday/cxs/jotun/Jotu
-workday | lgtcp | FAILED: 429 Client Error: Too Many Requests for url: https://lgtcp.wd502.myworkdayjobs.com/wday/cxs/lgtcp/lg
 workday | marmon | FAILED: 429 Client Error: Too Many Requests for url: https://marmon.wd501.myworkdayjobs.com/wday/cxs/marmon/
 workday | menarini | FAILED: 429 Client Error: Too Many Requests for url: https://menarini.wd103.myworkdayjobs.com/wday/cxs/menar
 workday | msk | FAILED: 429 Client Error: Too Many Requests for url: https://msk.wd108.myworkdayjobs.com/wday/cxs/msk/mskcc_
 workday | northmark | FAILED: 429 Client Error: Too Many Requests for url: https://northmark.wd108.myworkdayjobs.com/wday/cxs/nort
+workday | onedigital | FAILED: 429 Client Error: Too Many Requests for url: https://onedigital.wd504.myworkdayjobs.com/wday/cxs/one
 workday | pacs | FAILED: 429 Client Error: Too Many Requests for url: https://pacs.wd108.myworkdayjobs.com/wday/cxs/pacs/pacs
 workday | pointquestgroup | FAILED: 429 Client Error: Too Many Requests for url: https://pointquestgroup.wd108.myworkdayjobs.com/wday/cx
-workday | qiagen | FAILED: 429 Client Error: Too Many Requests for url: https://qiagen.wd502.myworkdayjobs.com/wday/cxs/qiagen/
+workday | relx | FAILED: 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/cirium
 workday | Salesforce | FAILED: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/sale
 workday | shift4payments | FAILED: 429 Client Error: Too Many Requests for url: https://shift4payments.wd108.myworkdayjobs.com/wday/cxs
 workday | soterahealth | FAILED: 429 Client Error: Too Many Requests for url: https://soterahealth.wd501.myworkdayjobs.com/wday/cxs/s
@@ -488,98 +492,108 @@ workday | takeda | FAILED: 429 Client Error: Too Many Requests for url: https://
 workday | thedacare | FAILED: 429 Client Error: Too Many Requests for url: https://thedacare.wd5.myworkdayjobs.com/wday/cxs/thedac
 workday | ttc | FAILED: 429 Client Error: Too Many Requests for url: https://ttc.wd1.myworkdayjobs.com/wday/cxs/ttc/Toro_Ext
 workday | unum | FAILED: 429 Client Error: Too Many Requests for url: https://unum.wd1.myworkdayjobs.com/wday/cxs/unum/Extern
+workday | walmart | FAILED: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmar
 workday | wri | FAILED: 429 Client Error: Too Many Requests for url: https://wri.wd501.myworkdayjobs.com/wday/cxs/wri/WRI/jo
-ashby | 130 employers | 3251
+ashby | 130 employers | 3230
 bamboohr | 8 employers | 96
 breezy | 3 employers | 76
-greenhouse | 158 employers | 14429
-icims | 17 employers | 1678
-lever | 8 employers | 216
-oracle | 41 employers | 15457
+greenhouse | 158 employers | 14439
+icims | 17 employers | 1687
+lever | 8 employers | 215
+oracle | 41 employers | 15435
 personio | 89 employers | 926
-pinpoint | 6 employers | 209
-recruitee | 33 employers | 576
-smartrecruiters | 39 employers | 8868
-successfactors | 23 employers | 19182
+pinpoint | 6 employers | 210
+recruitee | 33 employers | 575
+smartrecruiters | 39 employers | 8855
+successfactors | 23 employers | 19152
 taleo | 6 employers | 410
-teamtailor | 21 employers | 225
-workable | 95 employers | 2775
-workday | 43 employers | 92
+teamtailor | 21 employers | 226
+workable | 95 employers | 2770
+workday | 43 employers | 185
 careerjet | skipped (no CAREERJET_AFFID secret)
 jooble | skipped (no JOOBLE_KEY secret)
 google_jobs | skipped (no SERPAPI_KEY secret)
 locations | missing 3 | looked up 3 | found 1
-checks | descriptions opened 75 | {"dropped earlier": 11, "visa unclear (no mention)": 25, "visa unclear (ad unreadable)": 1}
---- search runner 5/10 (25.2 min)
-indeed | Oman | lecturer | 0
-linkedin | Qatar | data analyst | 40 (cut short: blocked)
-indeed | Kuwait | sales operations | 9
-linkedin | Qatar | power bi | 10 (cut short: blocked)
-indeed | Egypt | analytics manager | 5
-linkedin | Bahrain | analytics manager | BLOCKED (will retry)
+checks | descriptions opened 63 | {"dropped earlier": 10, "visa unclear (no mention)": 23, "visa unclear (ad unreadable)": 1}
+--- search runner 5/10 (28.7 min)
+indeed | Kuwait | sales operations | 6
+linkedin | Qatar | power bi | 50
+indeed | Egypt | analytics manager | 7
+linkedin | Bahrain | analytics manager | 6
 indeed | Turkey | business analyst visa sponsorship | 0
 linkedin | Oman | assistant professor | 0
 indeed | Malaysia | data scientist | 5
 linkedin | Kuwait | lecturer | 2
 indeed | Singapore | strategy and operations | 100
-linkedin | Jordan | data scientist | 3
+linkedin | Jordan | data scientist | BLOCKED (will retry)
 indeed | Japan | AI product visa sponsorship | 2
-linkedin | Egypt | strategy and planning | 70 (cut short: blocked)
+linkedin | Egypt | strategy and planning | BLOCKED (will retry)
 indeed | Ireland | business analyst visa sponsorship | 2
-linkedin | Istanbul, Türkiye | strategy and planning | 20 (cut short: blocked)
+linkedin | Istanbul, Türkiye | strategy and planning | 10 (cut short: blocked)
 indeed | Germany | data scientist visa sponsorship | 0
 linkedin | Singapore | revenue operations | BLOCKED (will retry)
-indeed | Netherlands | strategy visa sponsorship | 7
-linkedin | London, England, United Kingdom | data analyst visa sponsorship | BLOCKED (will retry)
+indeed | Netherlands | strategy visa sponsorship | 4
+linkedin | London, England, United Kingdom | data analyst visa sponsorship | 10 (cut short: blocked)
 indeed | Poland | AI product visa sponsorship | 0
-linkedin | United Kingdom | AI product manager visa sponsorship | 50
+linkedin | United Kingdom | AI product manager visa sponsorship | 40 (cut short: blocked)
 indeed | Czech Republic | business analyst visa sponsorship | 0
 linkedin | Germany | data scientist visa sponsorship | 50
 indeed | Portugal | data scientist visa sponsorship | 0
 linkedin | Poland | data analyst visa sponsorship | BLOCKED (will retry)
-indeed | Canada | strategy visa sponsorship | 9
-linkedin | Budapest, Hungary | AI product manager visa sponsorship | 8
-indeed | Australia | AI product visa sponsorship | 6
+indeed | Canada | strategy visa sponsorship | 7
+linkedin | Budapest, Hungary | AI product manager visa sponsorship | 5
+indeed | Australia | AI product visa sponsorship | 5
 linkedin | Lisbon, Portugal | data scientist visa sponsorship | 4
-indeed | Pakistan | power bi | 8
-linkedin | Australia | data analyst visa sponsorship | 30 (cut short: blocked)
+indeed | Pakistan | power bi | 7
+linkedin | Australia | data analyst visa sponsorship | BLOCKED (will retry)
 indeed | Pakistan | business operations | 100
-linkedin | New Zealand | AI product manager visa sponsorship | 4
+linkedin | New Zealand | AI product manager visa sponsorship | 5
 indeed | Pakistan | lecturer | 4
 linkedin | Lahore, Pakistan | AI product | 9
-indeed | Lahore | analytics manager | 10
+indeed | Lahore | analytics manager | 12
 linkedin | Lahore, Pakistan | head of data | 6
-indeed | Lahore | CRM | 37
-linkedin | Lahore, Pakistan | chief of staff | 7
-indeed | Karachi | business analyst | 6
+indeed | Lahore | CRM | 39
+linkedin | Lahore, Pakistan | chief of staff | BLOCKED (will retry)
+indeed | Karachi | business analyst | 7
 linkedin | Karachi, Pakistan | assistant professor | 1
 indeed | Karachi | business planning | 24
 linkedin | Karachi, Pakistan | salesforce | BLOCKED (will retry)
 indeed | Karachi | AI | 30
-linkedin | Islamabad, Pakistan | revenue operations | 10 (cut short: blocked)
+linkedin | Islamabad, Pakistan | revenue operations | BLOCKED (will retry)
 indeed | Islamabad | data scientist | 0
-linkedin | Islamabad, Pakistan | data analytics | 10 (cut short: blocked)
-indeed | Islamabad | sales operations | 16
-linkedin | Islamabad, Pakistan | growth analyst | 20 (cut short: blocked)
-indeed | Islamabad | trainer | 1
-linkedin | Dubai, United Arab Emirates | data scientist | 10 (cut short: blocked)
-indeed | United Arab Emirates | sales operations | 88
-linkedin | Abu Dhabi, United Arab Emirates | strategy and planning | 10 (cut short: blocked)
-indeed | Saudi Arabia | analytics manager | 3
-linkedin | United Arab Emirates | AI product | 30 (cut short: blocked)
+linkedin | Islamabad, Pakistan | data analytics | BLOCKED (will retry)
+linkedin: blocked 3 times in a row, waiting 2 minutes
+indeed | Islamabad | sales operations | 18
+linkedin | Islamabad, Pakistan | growth analyst | BLOCKED (will retry)
+indeed | Islamabad | trainer | 2
+linkedin | Dubai, United Arab Emirates | data scientist | 20 (cut short: blocked)
+indeed | United Arab Emirates | sales operations | 76
+linkedin | Abu Dhabi, United Arab Emirates | strategy and planning | 50 (cut short: blocked)
+indeed | Saudi Arabia | analytics manager | 4
+linkedin | United Arab Emirates | AI product | BLOCKED (will retry)
 indeed | Qatar | business analyst | 4
-linkedin | Riyadh, Saudi Arabia | sales operations | 64
-indeed | Qatar | AI specialist | 3
-linkedin | Jeddah, Saudi Arabia | revenue operations | 18
+linkedin | Riyadh, Saudi Arabia | sales operations | BLOCKED (will retry)
+indeed | Qatar | AI specialist | 2
+linkedin | Jeddah, Saudi Arabia | revenue operations | 12
 indeed | Bahrain | business planning | 6
 linkedin | Saudi Arabia | business intelligence | 10 (cut short: blocked)
 indeed | Oman | power bi | 0
-linkedin: retrying 5 blocked searches after a 90 second wait
-linkedin | Bahrain | analytics manager | 8 (retry)
-linkedin | Singapore | revenue operations | 50 (retry)
-linkedin | London, England, United Kingdom | data analyst visa sponsorship | BLOCKED again
-linkedin | Poland | data analyst visa sponsorship | 40 (retry) (cut short: blocked)
-linkedin | Karachi, Pakistan | salesforce | 10 (retry) (cut short: blocked)
+linkedin | Qatar | data analyst | BLOCKED (will retry)
+indeed | Oman | lecturer | 0
+linkedin: retrying 13 blocked searches after a 90 second wait
+linkedin | Jordan | data scientist | BLOCKED again
+linkedin | Egypt | strategy and planning | 40 (retry) (cut short: blocked)
+linkedin | Singapore | revenue operations | BLOCKED again
+linkedin | Poland | data analyst visa sponsorship | 10 (retry) (cut short: blocked)
+linkedin | Australia | data analyst visa sponsorship | 30 (retry) (cut short: blocked)
+linkedin | Lahore, Pakistan | chief of staff | 6 (retry)
+linkedin | Karachi, Pakistan | salesforce | 38 (retry)
+linkedin | Islamabad, Pakistan | revenue operations | 10 (retry) (cut short: blocked)
+linkedin | Islamabad, Pakistan | data analytics | 20 (retry) (cut short: blocked)
+linkedin | Islamabad, Pakistan | growth analyst | 22 (retry)
+linkedin | United Arab Emirates | AI product | BLOCKED again
+linkedin | Riyadh, Saudi Arabia | sales operations | BLOCKED again
+linkedin | Qatar | data analyst | BLOCKED again
 discovered employers | added | 7161
 workday | 7eleven | FAILED: 429 Client Error: Too Many Requests for url: https://7eleven.wd3.myworkdayjobs.com/wday/cxs/7eleven/
 workday | alantra | FAILED: 429 Client Error: Too Many Requests for url: https://alantra.wd3.myworkdayjobs.com/wday/cxs/alantra/
@@ -596,6 +610,7 @@ workday | galileo | FAILED: 429 Client Error: Too Many Requests for url: https:/
 workday | goddardenterprisesltd | FAILED: 429 Client Error: Too Many Requests for url: https://goddardenterprisesltd.wd5.myworkdayjobs.com/wda
 workday | Hitachi | FAILED: 429 Client Error: Too Many Requests for url: https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/
 workday | iko | FAILED: 429 Client Error: Too Many Requests for url: https://iko.wd3.myworkdayjobs.com/wday/cxs/iko/IKO_Care
+workday | Intel | FAILED: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte
 workday | juliusbaer | FAILED: 429 Client Error: Too Many Requests for url: https://juliusbaer.wd3.myworkdayjobs.com/wday/cxs/juliu
 workday | lilly | FAILED: 429 Client Error: Too Many Requests for url: https://lilly.wd115.myworkdayjobs.com/wday/cxs/lilly/LL
 workday | Mastercard | FAILED: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste
@@ -616,99 +631,96 @@ workday | thejacksonlaboratory | FAILED: 429 Client Error: Too Many Requests for
 workday | turo | FAILED: 429 Client Error: Too Many Requests for url: https://turo.wd12.myworkdayjobs.com/wday/cxs/turo/Turo_
 workday | walmart | FAILED: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmar
 workday | xboxgaming | FAILED: 429 Client Error: Too Many Requests for url: https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxg
-ashby | 130 employers | 2737
+ashby | 130 employers | 2735
 bamboohr | 7 employers | 87
-breezy | 3 employers | 97
-greenhouse | 159 employers | 6154
-icims | 17 employers | 2548
+breezy | 3 employers | 96
+greenhouse | 159 employers | 6155
+icims | 17 employers | 2554
 lever | 8 employers | 266
-oracle | 41 employers | 10898
-personio | 89 employers | 1168
+oracle | 41 employers | 10861
+personio | 89 employers | 1169
 pinpoint | 6 employers | 180
-recruitee | 33 employers | 753
-smartrecruiters | 39 employers | 9179
-successfactors | 22 employers | 3952
-taleo | 7 employers | 929
-teamtailor | 21 employers | 212
-workable | 94 employers | 10502
-workday | 44 employers | 388
-telegram | jobs_sql | 3
+recruitee | 33 employers | 755
+smartrecruiters | 39 employers | 9176
+successfactors | 22 employers | 3950
+taleo | 7 employers | 926
+teamtailor | 21 employers | 217
+workable | 94 employers | 10725
+workday | 44 employers | 372
+telegram | jobs_sql | 2
 locations | missing 16 | looked up 16 | found 6
-checks | descriptions opened 90 | {"dropped earlier": 18, "visa unclear (no mention)": 38}
---- search runner 6/10 (31.1 min)
-indeed | Kuwait | data analyst | 0
-linkedin | Qatar | business intelligence | 38
+checks | descriptions opened 69 | {"dropped earlier": 14, "visa unclear (no mention)": 35}
+--- search runner 6/10 (25.8 min)
 indeed | Kuwait | AI product | 0
-linkedin | Bahrain | data analyst | 31
-indeed | Egypt | strategy | 42
-linkedin | Bahrain | power bi | 40 (cut short: blocked)
+linkedin | Bahrain | data analyst | 20 (cut short: blocked)
+indeed | Egypt | strategy | 48
+linkedin | Bahrain | power bi | BLOCKED (will retry)
 indeed | Turkey | business intelligence visa sponsorship | 0
 linkedin | Oman | analytics manager | 6
-indeed | Malaysia | revenue operations | 56
-linkedin | Kuwait | assistant professor | 1
+indeed | Malaysia | revenue operations | 54
+linkedin | Kuwait | assistant professor | BLOCKED (will retry)
 indeed | Singapore | AI product | 100
-linkedin | Jordan | lecturer | 17
+linkedin | Jordan | lecturer | 14
 indeed | UK | data analyst visa sponsorship | 0
-linkedin | Egypt | data scientist | 45
-indeed | Ireland | business intelligence visa sponsorship | 7
-linkedin | Istanbul, Türkiye | data scientist | 50
+linkedin | Egypt | data scientist | 10 (cut short: blocked)
+indeed | Ireland | business intelligence visa sponsorship | 1
+linkedin | Istanbul, Türkiye | data scientist | 20 (cut short: blocked)
 indeed | Germany | revenue operations visa sponsorship | 0
-linkedin | Singapore | AI product | BLOCKED (will retry)
-indeed | Netherlands | data analyst relocation | 3
+linkedin | Singapore | AI product | 50
+indeed | Netherlands | data analyst relocation | 1
 linkedin | London, England, United Kingdom | business intelligence visa sponsorship | 20 (cut short: blocked)
 indeed | Hungary | data analyst visa sponsorship | 0
-linkedin | United Kingdom | strategy visa sponsorship | 50
+linkedin | United Kingdom | strategy visa sponsorship | 48 (cut short: blocked)
 indeed | Czech Republic | business intelligence visa sponsorship | 0
-linkedin | Germany | revenue operations visa sponsorship | 20 (cut short: blocked)
+linkedin | Germany | revenue operations visa sponsorship | 10 (cut short: blocked)
 indeed | Portugal | revenue operations visa sponsorship | 0
-linkedin | Poland | business intelligence visa sponsorship | 10 (cut short: blocked)
-indeed | Canada | data analyst relocation | 10
+linkedin | Poland | business intelligence visa sponsorship | 40 (cut short: blocked)
+indeed | Canada | data analyst relocation | 8
 linkedin | Budapest, Hungary | strategy visa sponsorship | BLOCKED (will retry)
 indeed | New Zealand | data analyst visa sponsorship | 0
 linkedin | Lisbon, Portugal | revenue operations visa sponsorship | 2
-indeed | Pakistan | data analytics | 43
-linkedin | Australia | business intelligence visa sponsorship | 49 (cut short: blocked)
-indeed | Pakistan | revenue operations | 41
-linkedin | New Zealand | strategy visa sponsorship | 30 (cut short: blocked)
-indeed | Pakistan | assistant professor | 12
+indeed | Pakistan | data analytics | 48
+linkedin | Australia | business intelligence visa sponsorship | 50
+indeed | Pakistan | revenue operations | 45
+linkedin | New Zealand | strategy visa sponsorship | 20 (cut short: blocked)
+indeed | Pakistan | assistant professor | 1
 linkedin | Lahore, Pakistan | strategy and planning | 10 (cut short: blocked)
-indeed | Lahore | product analyst | 2
-linkedin | Lahore, Pakistan | BI developer | 11
-indeed | Lahore | pricing analyst | 0
+indeed | Lahore | product analyst | 3
+linkedin | Lahore, Pakistan | BI developer | 10
+indeed | Lahore | pricing analyst | 1
 linkedin | Lahore, Pakistan | operations analyst | BLOCKED (will retry)
-indeed | Karachi | business intelligence | 9
-linkedin | Karachi, Pakistan | analytics manager | 11
+indeed | Karachi | business intelligence | 7
+linkedin | Karachi, Pakistan | analytics manager | 12
 indeed | Karachi | strategy and operations | 21
-linkedin | Karachi, Pakistan | AI specialist | 11
-indeed | Karachi | AI product | 12
-linkedin | Islamabad, Pakistan | sales operations | 30 (cut short: blocked)
+linkedin | Karachi, Pakistan | AI specialist | 9
+indeed | Karachi | AI product | 14
+linkedin | Islamabad, Pakistan | sales operations | 42
 indeed | Islamabad | machine learning | 4
-linkedin | Islamabad, Pakistan | product analyst | 13
-indeed | Islamabad | salesforce | 6
-linkedin | Islamabad, Pakistan | MIS | 10 (cut short: blocked)
+linkedin | Islamabad, Pakistan | product analyst | 16
+indeed | Islamabad | salesforce | 7
+linkedin | Islamabad, Pakistan | MIS | 36
 indeed | United Arab Emirates | data analyst | 11
-linkedin | Dubai, United Arab Emirates | lecturer | BLOCKED (will retry)
-indeed | United Arab Emirates | AI product | 48
-linkedin | Abu Dhabi, United Arab Emirates | data scientist | BLOCKED (will retry)
-indeed | Saudi Arabia | strategy | 57
+linkedin | Dubai, United Arab Emirates | lecturer | 10 (cut short: blocked)
+indeed | United Arab Emirates | AI product | 39
+linkedin | Abu Dhabi, United Arab Emirates | data scientist | 36
+indeed | Saudi Arabia | strategy | 53
 linkedin | United Arab Emirates | strategy and planning | BLOCKED (will retry)
-linkedin: blocked 3 times in a row, waiting 2 minutes
 indeed | Qatar | business intelligence | 5
-linkedin | Riyadh, Saudi Arabia | AI product | 14
+linkedin | Riyadh, Saudi Arabia | AI product | BLOCKED (will retry)
 indeed | Qatar | pricing analyst | 0
-linkedin | Jeddah, Saudi Arabia | sales operations | BLOCKED (will retry)
+linkedin | Jeddah, Saudi Arabia | sales operations | 20 (cut short: blocked)
 indeed | Bahrain | revenue operations | 7
-linkedin | Saudi Arabia | revenue operations | BLOCKED (will retry)
+linkedin | Saudi Arabia | revenue operations | 40 (cut short: blocked)
 indeed | Oman | data scientist | 0
-linkedin: retrying 8 blocked searches after a 90 second wait
-linkedin | Singapore | AI product | 40 (retry) (cut short: blocked)
-linkedin | Budapest, Hungary | strategy visa sponsorship | BLOCKED again
-linkedin | Lahore, Pakistan | operations analyst | 29 (retry)
-linkedin | Dubai, United Arab Emirates | lecturer | 10 (retry) (cut short: blocked)
-linkedin | Abu Dhabi, United Arab Emirates | data scientist | 43 (retry)
-linkedin | United Arab Emirates | strategy and planning | 60 (retry) (cut short: blocked)
-linkedin | Jeddah, Saudi Arabia | sales operations | 34 (retry)
-linkedin | Saudi Arabia | revenue operations | 50 (retry) (cut short: blocked)
+linkedin | Qatar | business intelligence | 20 (cut short: blocked)
+indeed | Kuwait | data analyst | 0
+linkedin: retrying 6 blocked searches after a 90 second wait
+linkedin | Bahrain | power bi | 40 (retry) (cut short: blocked)
+linkedin | Kuwait | assistant professor | 1 (retry)
+linkedin | Budapest, Hungary | strategy visa sponsorship | 50 (retry)
+linkedin | Lahore, Pakistan | operations analyst | BLOCKED again
+linkedin | United Arab Emirates | strategy and planning | BLOCKED again
+linkedin | Riyadh, Saudi Arabia | AI product | BLOCKED again
 discovered employers | added | 7161
 workday | abb | FAILED: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/external
 workday | bakertilly | FAILED: 429 Client Error: Too Many Requests for url: https://bakertilly.wd5.myworkdayjobs.com/wday/cxs/baker
@@ -721,159 +733,172 @@ workday | euroapi | FAILED: 429 Client Error: Too Many Requests for url: https:/
 workday | ffive | FAILED: 429 Client Error: Too Many Requests for url: https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jo
 workday | fnbcorp | FAILED: 429 Client Error: Too Many Requests for url: https://fnbcorp.wd501.myworkdayjobs.com/wday/cxs/fnbcor
 workday | galileo | FAILED: 429 Client Error: Too Many Requests for url: https://galileo.wd3.myworkdayjobs.com/wday/cxs/galileo/
-workday | gohealthuc | FAILED: 429 Client Error: Too Many Requests for url: https://gohealthuc.wd12.myworkdayjobs.com/wday/cxs/gohe
 workday | harriscomputer | FAILED: 429 Client Error: Too Many Requests for url: https://harriscomputer.wd3.myworkdayjobs.com/wday/cxs/h
 workday | homedepot | FAILED: 429 Client Error: Too Many Requests for url: https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homede
 workday | intelcomgroup | FAILED: 429 Client Error: Too Many Requests for url: https://intelcomgroup.wd3.myworkdayjobs.com/wday/cxs/in
+workday | livenation | FAILED: 429 Client Error: Too Many Requests for url: https://livenation.wd503.myworkdayjobs.com/wday/cxs/liv
 workday | mckesson | FAILED: 429 Client Error: Too Many Requests for url: https://mckesson.wd3.myworkdayjobs.com/wday/cxs/mckesso
+workday | newday | FAILED: 429 Client Error: Too Many Requests for url: https://newday.wd3.myworkdayjobs.com/wday/cxs/newday/Ne
 workday | ntrs | FAILED: 429 Client Error: Too Many Requests for url: https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northe
-workday | pattersoncompanies | FAILED: 429 Client Error: Too Many Requests for url: https://pattersoncompanies.wd501.myworkdayjobs.com/wday
 workday | probegroup | FAILED: 429 Client Error: Too Many Requests for url: https://probegroup.wd3.myworkdayjobs.com/wday/cxs/probe
 workday | railpool | FAILED: 429 Client Error: Too Many Requests for url: https://railpool.wd103.myworkdayjobs.com/wday/cxs/railp
+workday | risepoint | FAILED: 429 Client Error: Too Many Requests for url: https://risepoint.wd503.myworkdayjobs.com/wday/cxs/rise
 workday | sandvik | FAILED: 429 Client Error: Too Many Requests for url: https://sandvik.wd3.myworkdayjobs.com/wday/cxs/sandvik/
+workday | sulzer | FAILED: 429 Client Error: Too Many Requests for url: https://sulzer.wd502.myworkdayjobs.com/wday/cxs/sulzer/
 workday | Contour Software | FAILED: 429 Client Error: Too Many Requests for url: https://talentmanagementsolution.wd3.myworkdayjobs.com/
 workday | thermofisher | FAILED: 429 Client Error: Too Many Requests for url: https://thermofisher.wd5.myworkdayjobs.com/wday/cxs/the
 workday | tvh | FAILED: 429 Client Error: Too Many Requests for url: https://tvh.wd3.myworkdayjobs.com/wday/cxs/tvh/JobsatTV
-workday | valleyhealth | FAILED: 429 Client Error: Too Many Requests for url: https://valleyhealth.wd12.myworkdayjobs.com/wday/cxs/va
 workday | warnerbros | FAILED: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warne
-ashby | 130 employers | 4261
+workday | xboxgaming | FAILED: 429 Client Error: Too Many Requests for url: https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxg
+ashby | 130 employers | 4273
 bamboohr | 7 employers | 69
 breezy | 3 employers | 18
-greenhouse | 159 employers | 6439
-icims | 17 employers | 1202
-lever | 7 employers | 840
-oracle | 42 employers | 9373
-personio | 89 employers | 948
-pinpoint | 5 employers | 144
-recruitee | 34 employers | 811
-smartrecruiters | 39 employers | 6402
-successfactors | 22 employers | 3272
-taleo | 7 employers | 888
-teamtailor | 21 employers | 506
-workable | 94 employers | 11512
-workday | 44 employers | 639
+greenhouse | 159 employers | 6432
+icims | 17 employers | 1211
+lever | 7 employers | 788
+oracle | 42 employers | 9348
+personio | 89 employers | 949
+pinpoint | 5 employers | 137
+recruitee | 34 employers | 812
+smartrecruiters | 39 employers | 6390
+successfactors | 22 employers | 3257
+taleo | 7 employers | 661
+teamtailor | 21 employers | 495
+workable | 94 employers | 11525
+workday | 44 employers | 504
 google_alerts | skipped (no feeds yet: add GOOGLE_ALERTS_FEEDS secret)
 brave | skipped (no BRAVE_KEY secret)
 signals | pages opened 0 | jobs read 0
 locations | missing 18 | looked up 18 | found 11
-checks | descriptions opened 81 | {"dropped earlier": 6, "visa unclear (no mention)": 27, "visa ruled out": 2}
---- search runner 7/10 (42.9 min)
-indeed | Kuwait | business analyst | 0
-linkedin | Karachi, Pakistan | power bi | BLOCKED (will retry)
+checks | descriptions opened 56 | {"dropped earlier": 6, "visa unclear (no mention)": 17}
+--- search runner 7/10 (40.9 min)
 indeed | Kuwait | AI specialist | 0
-linkedin | Karachi, Pakistan | business planning | 50
+linkedin | Karachi, Pakistan | business planning | BLOCKED (will retry)
 indeed | Egypt | business planning | 28
 linkedin | Islamabad, Pakistan | AI product | BLOCKED (will retry)
 indeed | Turkey | data scientist visa sponsorship | 0
-linkedin | Islamabad, Pakistan | head of data | BLOCKED (will retry)
+linkedin | Islamabad, Pakistan | head of data | 3
 indeed | Malaysia | strategy and operations | 100
-linkedin | Islamabad, Pakistan | chief of staff | 4
-indeed | Singapore | pricing analyst | 10
-linkedin | Dubai, United Arab Emirates | assistant professor | 12
+linkedin | Islamabad, Pakistan | chief of staff | 3
+indeed | Singapore | pricing analyst | 9
+linkedin | Dubai, United Arab Emirates | assistant professor | 9
 indeed | UK | business analyst visa sponsorship | 0
-linkedin | Abu Dhabi, United Arab Emirates | lecturer | 10 (cut short: blocked)
-indeed | Ireland | data scientist visa sponsorship | 1
-linkedin | United Arab Emirates | data scientist | 40 (cut short: blocked)
-indeed | Germany | strategy visa sponsorship | 5
-linkedin | Riyadh, Saudi Arabia | strategy and planning | 89 (cut short: blocked)
-indeed | Netherlands | AI product visa sponsorship | 2
-linkedin | Jeddah, Saudi Arabia | AI product | BLOCKED (will retry)
+linkedin | Abu Dhabi, United Arab Emirates | lecturer | BLOCKED (will retry)
+indeed | Ireland | data scientist visa sponsorship | 2
+linkedin | United Arab Emirates | data scientist | BLOCKED (will retry)
+indeed | Germany | strategy visa sponsorship | 3
+linkedin | Riyadh, Saudi Arabia | strategy and planning | 99 (cut short: blocked)
+indeed | Netherlands | AI product visa sponsorship | 0
+linkedin | Jeddah, Saudi Arabia | AI product | 5
 indeed | Hungary | business analyst visa sponsorship | 0
-linkedin | Saudi Arabia | sales operations | 100
+linkedin | Saudi Arabia | sales operations | BLOCKED (will retry)
 indeed | Czech Republic | data scientist visa sponsorship | 0
-linkedin | Qatar | revenue operations | 30
+linkedin | Qatar | revenue operations | 20 (cut short: blocked)
 indeed | Portugal | strategy visa sponsorship | 0
-linkedin | Bahrain | business intelligence | 20
-indeed | Canada | AI product visa sponsorship | 11
-linkedin | Oman | data analyst | 18
+linkedin | Bahrain | business intelligence | 17
+indeed | Canada | AI product visa sponsorship | 5
+linkedin | Oman | data analyst | 17
 indeed | New Zealand | business analyst visa sponsorship | 0
 linkedin | Oman | power bi | BLOCKED (will retry)
-indeed | Pakistan | data scientist | 2
-linkedin | Kuwait | analytics manager | 5
+indeed | Pakistan | data scientist | 0
+linkedin | Kuwait | analytics manager | BLOCKED (will retry)
 indeed | Pakistan | sales operations | 100
-linkedin | Jordan | assistant professor | BLOCKED (will retry)
+linkedin | Jordan | assistant professor | 6
 indeed | Pakistan | trainer | 9
-linkedin | Egypt | lecturer | 26
+linkedin | Egypt | lecturer | BLOCKED (will retry)
 indeed | Lahore | MIS | 3
-linkedin | Kuala Lumpur, Malaysia | data analyst | 50
+linkedin | Kuala Lumpur, Malaysia | data analyst | 30 (cut short: blocked)
 indeed | Lahore | growth | 100
 linkedin | Singapore | strategy and planning | 10 (cut short: blocked)
-indeed | Karachi | power bi | 4
-linkedin | London, England, United Kingdom | data scientist visa sponsorship | 50
-indeed | Karachi | business operations | 68
+indeed | Karachi | power bi | 3
+linkedin | London, England, United Kingdom | data scientist visa sponsorship | BLOCKED (will retry)
+indeed | Karachi | business operations | 61
 linkedin | Ireland | data analyst visa sponsorship | BLOCKED (will retry)
 indeed | Karachi | lecturer | 2
 linkedin | Germany | AI product manager visa sponsorship | BLOCKED (will retry)
+linkedin: blocked 3 times in a row, waiting 2 minutes
 indeed | Islamabad | analytics manager | 8
-linkedin | Poland | data scientist visa sponsorship | 10 (cut short: blocked)
+linkedin | Poland | data scientist visa sponsorship | 50
 indeed | Islamabad | CRM | 31
-linkedin | Prague, Czechia | data analyst visa sponsorship | 32
-indeed | United Arab Emirates | business analyst | 14
-linkedin | Lisbon, Portugal | AI product manager visa sponsorship | 6
-indeed | United Arab Emirates | AI specialist | 16
-linkedin | Australia | data scientist visa sponsorship | 10 (cut short: blocked)
-indeed | Saudi Arabia | business planning | 73
-linkedin | Lahore, Pakistan | data scientist | 18
-indeed | Qatar | power bi | 6
-linkedin | Lahore, Pakistan | strategy manager | BLOCKED (will retry)
+linkedin | Prague, Czechia | data analyst visa sponsorship | 20 (cut short: blocked)
+indeed | United Arab Emirates | business analyst | 12
+linkedin | Lisbon, Portugal | AI product manager visa sponsorship | BLOCKED (will retry)
+indeed | United Arab Emirates | AI specialist | 15
+linkedin | Australia | data scientist visa sponsorship | BLOCKED (will retry)
+indeed | Saudi Arabia | business planning | 67
+linkedin | Lahore, Pakistan | data scientist | 15
+indeed | Qatar | power bi | 7
+linkedin | Lahore, Pakistan | strategy manager | 23
 indeed | Qatar | lecturer | 0
 linkedin | Karachi, Pakistan | data analyst | 20 (cut short: blocked)
-indeed | Bahrain | sales operations | 11
+indeed | Bahrain | sales operations | 9
+linkedin | Karachi, Pakistan | power bi | 20 (cut short: blocked)
 indeed | Oman | analytics manager | 0
-linkedin: retrying 9 blocked searches after a 90 second wait
-linkedin | Karachi, Pakistan | power bi | 50 (retry)
-linkedin | Islamabad, Pakistan | AI product | 12 (retry)
-linkedin | Islamabad, Pakistan | head of data | 3 (retry)
-linkedin | Jeddah, Saudi Arabia | AI product | 5 (retry)
-linkedin | Oman | power bi | 20 (retry) (cut short: blocked)
-linkedin | Jordan | assistant professor | 8 (retry)
-linkedin | Ireland | data analyst visa sponsorship | 10 (retry) (cut short: blocked)
-linkedin | Germany | AI product manager visa sponsorship | 50 (retry)
-linkedin | Lahore, Pakistan | strategy manager | 10 (retry) (cut short: blocked)
+indeed | Kuwait | business analyst | 0
+linkedin: retrying 13 blocked searches after a 90 second wait
+linkedin | Karachi, Pakistan | business planning | 10 (retry) (cut short: blocked)
+linkedin | Islamabad, Pakistan | AI product | 10 (retry) (cut short: blocked)
+linkedin | Abu Dhabi, United Arab Emirates | lecturer | 27 (retry)
+linkedin | United Arab Emirates | data scientist | 10 (retry) (cut short: blocked)
+linkedin | Saudi Arabia | sales operations | 90 (retry) (cut short: blocked)
+linkedin | Oman | power bi | 10 (retry) (cut short: blocked)
+linkedin | Kuwait | analytics manager | 5 (retry)
+linkedin | Egypt | lecturer | BLOCKED again
+linkedin | London, England, United Kingdom | data scientist visa sponsorship | 10 (retry) (cut short: blocked)
+linkedin | Ireland | data analyst visa sponsorship | 30 (retry) (cut short: blocked)
+linkedin | Germany | AI product manager visa sponsorship | 20 (retry) (cut short: blocked)
+linkedin | Lisbon, Portugal | AI product manager visa sponsorship | BLOCKED again
+linkedin | Australia | data scientist visa sponsorship | 10 (retry) (cut short: blocked)
 discovered employers | added | 7161
+oracle | fa-evdq-saasfaprod1 | FAILED: 503 Server Error: Service Unavailable for url: https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hc
 workday | abercrombie | FAILED: 429 Client Error: Too Many Requests for url: https://abercrombie.wd108.myworkdayjobs.com/wday/cxs/ab
 workday | alcon | FAILED: 429 Client Error: Too Many Requests for url: https://alcon.wd5.myworkdayjobs.com/wday/cxs/alcon/care
 workday | Barclays | FAILED: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclay
 workday | boeing | FAILED: 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/ex
 workday | capri | FAILED: 429 Client Error: Too Many Requests for url: https://capri.wd1.myworkdayjobs.com/wday/cxs/capri/Mich
 workday | cloudera | FAILED: 429 Client Error: Too Many Requests for url: https://cloudera.wd5.myworkdayjobs.com/wday/cxs/clouder
+workday | corelab | FAILED: 429 Client Error: Too Many Requests for url: https://corelab.wd12.myworkdayjobs.com/wday/cxs/corelab
 workday | csusystem | FAILED: 429 Client Error: Too Many Requests for url: https://csusystem.wd12.myworkdayjobs.com/wday/cxs/csusy
 workday | dexcom | FAILED: 429 Client Error: Too Many Requests for url: https://dexcom.wd1.myworkdayjobs.com/wday/cxs/dexcom/de
+workday | epiqsystems | FAILED: 429 Client Error: Too Many Requests for url: https://epiqsystems.wd503.myworkdayjobs.com/wday/cxs/ep
+workday | evotecgroup | FAILED: 429 Client Error: Too Many Requests for url: https://evotecgroup.wd3.myworkdayjobs.com/wday/cxs/evot
 workday | finning | FAILED: 429 Client Error: Too Many Requests for url: https://finning.wd3.myworkdayjobs.com/wday/cxs/finning/
 workday | gehc | FAILED: 429 Client Error: Too Many Requests for url: https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/gehc_e
 workday | hastingsdirect | FAILED: 429 Client Error: Too Many Requests for url: https://hastingsdirect.wd3.myworkdayjobs.com/wday/cxs/h
 workday | independencepetgroup | FAILED: 429 Client Error: Too Many Requests for url: https://independencepetgroup.wd12.myworkdayjobs.com/wda
 workday | ironmountain | FAILED: 429 Client Error: Too Many Requests for url: https://ironmountain.wd5.myworkdayjobs.com/wday/cxs/iro
+workday | livenation | FAILED: 429 Client Error: Too Many Requests for url: https://livenation.wd503.myworkdayjobs.com/wday/cxs/liv
 workday | mdlz | FAILED: 429 Client Error: Too Many Requests for url: https://mdlz.wd3.myworkdayjobs.com/wday/cxs/mdlz/extern
 workday | mgpru | FAILED: 429 Client Error: Too Many Requests for url: https://mgpru.wd3.myworkdayjobs.com/wday/cxs/mgpru/mand
+workday | mvh | FAILED: 429 Client Error: Too Many Requests for url: https://mvh.wd115.myworkdayjobs.com/wday/cxs/mvh/antech
 workday | nexperia | FAILED: 429 Client Error: Too Many Requests for url: https://nexperia.wd3.myworkdayjobs.com/wday/cxs/nexperi
 workday | pax8inc | FAILED: 429 Client Error: Too Many Requests for url: https://pax8inc.wd12.myworkdayjobs.com/wday/cxs/pax8inc
 workday | promedica | FAILED: 429 Client Error: Too Many Requests for url: https://promedica.wd12.myworkdayjobs.com/wday/cxs/prome
 workday | rakuten | FAILED: 429 Client Error: Too Many Requests for url: https://rakuten.wd1.myworkdayjobs.com/wday/cxs/rakuten/
 workday | roberthalf | FAILED: 429 Client Error: Too Many Requests for url: https://roberthalf.wd1.myworkdayjobs.com/wday/cxs/rober
 workday | sandy | FAILED: 429 Client Error: Too Many Requests for url: https://sandy.wd12.myworkdayjobs.com/wday/cxs/sandy/San
-workday | situsamc | FAILED: 429 Client Error: Too Many Requests for url: https://situsamc.wd1.myworkdayjobs.com/wday/cxs/situsam
 workday | srsdistribution | FAILED: 429 Client Error: Too Many Requests for url: https://srsdistribution.wd1.myworkdayjobs.com/wday/cxs/
-workday | sundayriley | FAILED: 422 Client Error: Unprocessable Entity for url: https://sundayriley.wd1.myworkdayjobs.com/wday/cxs/s
+workday | sundayriley | FAILED: 429 Client Error: Too Many Requests for url: https://sundayriley.wd1.myworkdayjobs.com/wday/cxs/sund
 workday | talentmanagementsolution | FAILED: 429 Client Error: Too Many Requests for url: https://talentmanagementsolution.wd3.myworkdayjobs.com/
 workday | thgrp | FAILED: 429 Client Error: Too Many Requests for url: https://thgrp.wd12.myworkdayjobs.com/wday/cxs/thgrp/Env
-ashby | 130 employers | 3738
-bamboohr | 7 employers | 92
-breezy | 3 employers | 50
-greenhouse | 159 employers | 7008
-icims | 17 employers | 1705
-lever | 7 employers | 987
-oracle | 42 employers | 9911
+workday | warnerbros | FAILED: 429 Client Error: Too Many Requests for url: https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warne
+ashby | 130 employers | 3751
+bamboohr | 7 employers | 91
+breezy | 3 employers | 51
+greenhouse | 159 employers | 7011
+icims | 17 employers | 1702
+lever | 7 employers | 989
+oracle | 42 employers | 9827
 personio | 89 employers | 1030
-pinpoint | 5 employers | 431
-recruitee | 34 employers | 1623
-smartrecruiters | 39 employers | 5940
-successfactors | 22 employers | 2666
-taleo | 7 employers | 593
+pinpoint | 5 employers | 427
+recruitee | 34 employers | 1622
+smartrecruiters | 39 employers | 5949
+successfactors | 22 employers | 2646
+taleo | 7 employers | 618
 teamtailor | 21 employers | 419
-workable | 94 employers | 4085
-workday | 44 employers | 426
-university | FAST-NUCES | new links 0 | relevant 0
+workable | 94 employers | 4097
+workday | 44 employers | 304
+university | FAST-NUCES | new links 1 | relevant 1
 university | LUMS | new links 0 | relevant 0
 university | NUST | new links 0 | relevant 0
 university | COMSATS University | new links 0 | relevant 0
@@ -887,11 +912,11 @@ university | Forman Christian College | new links 0 | relevant 0
 university | Beaconhouse National University | new links 0 | relevant 0
 university | Habib University | new links 0 | relevant 0
 university | SZABIST | new links 0 | relevant 0
-university | Air University | new links 12 | relevant 0
+university | Air University | new links 0 | relevant 0
 university | Bahria University | new links 0 | relevant 0
 university | Quaid-i-Azam University | new links 0 | relevant 0
 university | PIEAS | new links 0 | relevant 0
-university | GIKI | FAILED: Failed to perform, curl: (28) Connection timed out after 42716 milliseconds. See
+university | GIKI | FAILED: Failed to perform, curl: (28) Connection timed out after 43442 milliseconds. See
 university | UET Lahore | new links 0 | relevant 0
 university | University of Wollongong in Dubai | new links 0 | relevant 0
 university | Middlesex University Dubai | new links 0 | relevant 0
@@ -905,106 +930,99 @@ university | Alfaisal University | new links 0 | relevant 0
 university | Effat University | new links 0 | relevant 0
 university | Qatar University | FAILED: Failed to perform, curl: (56) Connection closed abruptly. See https://curl.se/li
 university | University of Doha for Science and Technology | new links 0 | relevant 0
-locations | missing 12 | looked up 12 | found 1
-checks | descriptions opened 90 | {"dropped earlier": 7, "visa unclear (no mention)": 37}
---- search runner 8/10 (38.4 min)
-indeed | Kuwait | business intelligence | 1
-linkedin | Karachi, Pakistan | business analyst | BLOCKED (will retry)
+locations | missing 10 | looked up 10 | found 2
+checks | descriptions opened 76 | {"dropped earlier": 5, "visa unclear (no mention)": 29}
+--- search runner 8/10 (36.3 min)
 indeed | Kuwait | pricing analyst | 0
 linkedin | Karachi, Pakistan | pricing analyst | BLOCKED (will retry)
-indeed | Egypt | revenue operations | 8
-linkedin | Islamabad, Pakistan | strategy and planning | 10 (cut short: blocked)
+indeed | Egypt | revenue operations | 10
+linkedin | Islamabad, Pakistan | strategy and planning | BLOCKED (will retry)
 indeed | Turkey | revenue operations visa sponsorship | 0
-linkedin | Islamabad, Pakistan | BI developer | 9
-indeed | Malaysia | AI product | 75
-linkedin | Islamabad, Pakistan | operations analyst | 22
+linkedin | Islamabad, Pakistan | BI developer | 8
+indeed | Malaysia | AI product | 70
+linkedin | Islamabad, Pakistan | operations analyst | BLOCKED (will retry)
 indeed | Japan | data analyst visa sponsorship | 1
-linkedin | Dubai, United Arab Emirates | analytics manager | 51
-indeed | UK | business intelligence visa sponsorship | 57
-linkedin | Abu Dhabi, United Arab Emirates | assistant professor | 28
+linkedin | Dubai, United Arab Emirates | analytics manager | BLOCKED (will retry)
+indeed | UK | business intelligence visa sponsorship | 69
+linkedin | Abu Dhabi, United Arab Emirates | assistant professor | 25
 indeed | Ireland | revenue operations visa sponsorship | 1
-linkedin | United Arab Emirates | lecturer | 50 (cut short: blocked)
-indeed | Germany | data analyst relocation | 1
-linkedin | Riyadh, Saudi Arabia | data scientist | 16
+linkedin | United Arab Emirates | lecturer | 30 (cut short: blocked)
+indeed | Germany | data analyst relocation | 2
+linkedin | Riyadh, Saudi Arabia | data scientist | 17
 indeed | Poland | data analyst visa sponsorship | 0
-linkedin | Jeddah, Saudi Arabia | strategy and planning | 20 (cut short: blocked)
+linkedin | Jeddah, Saudi Arabia | strategy and planning | 40 (cut short: blocked)
 indeed | Hungary | business intelligence visa sponsorship | 0
-linkedin | Saudi Arabia | AI product | 30
+linkedin | Saudi Arabia | AI product | 35
 indeed | Czech Republic | revenue operations visa sponsorship | 0
 linkedin | Qatar | sales operations | 50
 indeed | Portugal | data analyst relocation | 0
 linkedin | Bahrain | revenue operations | 9
 indeed | Australia | data analyst visa sponsorship | 0
-linkedin | Oman | business intelligence | 13
+linkedin | Oman | business intelligence | BLOCKED (will retry)
 indeed | New Zealand | business intelligence visa sponsorship | 0
-linkedin | Kuwait | data analyst | BLOCKED (will retry)
+linkedin | Kuwait | data analyst | 10 (cut short: blocked)
 indeed | Pakistan | machine learning | 6
 linkedin | Kuwait | power bi | BLOCKED (will retry)
-indeed | Pakistan | salesforce | 15
+indeed | Pakistan | salesforce | 20
 linkedin | Jordan | analytics manager | BLOCKED (will retry)
-linkedin: blocked 3 times in a row, waiting 2 minutes
-indeed | Lahore | data analyst | 3
-linkedin | Egypt | assistant professor | BLOCKED (will retry)
-indeed | Lahore | strategy | 62
+indeed | Lahore | data analyst | 4
+linkedin | Egypt | assistant professor | 8
+indeed | Lahore | strategy | 69
 linkedin | Kuala Lumpur, Malaysia | business intelligence | 10 (cut short: blocked)
-indeed | Lahore | operations analyst | 1
+indeed | Lahore | operations analyst | 3
 linkedin | Singapore | data scientist | BLOCKED (will retry)
-indeed | Karachi | data analytics | 11
-linkedin | London, England, United Kingdom | revenue operations visa sponsorship | 50
-indeed | Karachi | revenue operations | 13
-linkedin | Ireland | business intelligence visa sponsorship | BLOCKED (will retry)
+indeed | Karachi | data analytics | 13
+linkedin | London, England, United Kingdom | revenue operations visa sponsorship | 20 (cut short: blocked)
+indeed | Karachi | revenue operations | 14
+linkedin | Ireland | business intelligence visa sponsorship | 50
 indeed | Karachi | assistant professor | 0
-linkedin | Germany | strategy visa sponsorship | 10 (cut short: blocked)
+linkedin | Germany | strategy visa sponsorship | 50
 indeed | Islamabad | product analyst | 4
 linkedin | Poland | revenue operations visa sponsorship | BLOCKED (will retry)
 indeed | Islamabad | pricing analyst | 1
-linkedin | Prague, Czechia | business intelligence visa sponsorship | 20 (cut short: blocked)
-indeed | United Arab Emirates | business intelligence | 21
+linkedin | Prague, Czechia | business intelligence visa sponsorship | BLOCKED (will retry)
+indeed | United Arab Emirates | business intelligence | 18
 linkedin | Lisbon, Portugal | strategy visa sponsorship | 14
-indeed | United Arab Emirates | pricing analyst | 2
+indeed | United Arab Emirates | pricing analyst | 1
 linkedin | Australia | revenue operations visa sponsorship | 10 (cut short: blocked)
-indeed | Saudi Arabia | revenue operations | 18
+indeed | Saudi Arabia | revenue operations | 16
 linkedin | Lahore, Pakistan | lecturer | BLOCKED (will retry)
 indeed | Qatar | data scientist | 1
-linkedin | Lahore, Pakistan | corporate planning | BLOCKED (will retry)
+linkedin | Lahore, Pakistan | corporate planning | 10 (cut short: blocked)
 indeed | Bahrain | data analyst | 0
-linkedin | Karachi, Pakistan | business intelligence | 16
+linkedin | Karachi, Pakistan | business intelligence | 13
 indeed | Bahrain | AI product | 1
-indeed | Oman | strategy | 8
-linkedin: retrying 11 blocked searches after a 90 second wait
-linkedin | Karachi, Pakistan | business analyst | 10 (retry) (cut short: blocked)
-linkedin | Karachi, Pakistan | pricing analyst | 20 (retry)
-linkedin | Kuwait | data analyst | 15 (retry)
-linkedin | Kuwait | power bi | 10 (retry) (cut short: blocked)
-linkedin | Jordan | analytics manager | 13 (retry)
-linkedin | Egypt | assistant professor | BLOCKED again
-linkedin | Singapore | data scientist | 30 (retry) (cut short: blocked)
-linkedin | Ireland | business intelligence visa sponsorship | BLOCKED again
-linkedin | Poland | revenue operations visa sponsorship | 30 (retry) (cut short: blocked)
-linkedin | Lahore, Pakistan | lecturer | 4 (retry)
-linkedin | Lahore, Pakistan | corporate planning | BLOCKED again
+linkedin | Karachi, Pakistan | business analyst | BLOCKED (will retry)
+indeed | Oman | strategy | 9
+indeed | Kuwait | business intelligence | 0
+linkedin: retrying 12 blocked searches after a 90 second wait
+linkedin | Karachi, Pakistan | pricing analyst | BLOCKED again
+linkedin | Islamabad, Pakistan | strategy and planning | 10 (retry) (cut short: blocked)
+linkedin | Islamabad, Pakistan | operations analyst | 10 (retry) (cut short: blocked)
+linkedin | Dubai, United Arab Emirates | analytics manager | 30 (retry) (cut short: blocked)
+linkedin | Oman | business intelligence | 10 (retry) (cut short: blocked)
+linkedin | Kuwait | power bi | 30 (retry) (cut short: blocked)
+linkedin | Jordan | analytics manager | 10 (retry) (cut short: blocked)
+linkedin | Singapore | data scientist | 10 (retry) (cut short: blocked)
+linkedin | Poland | revenue operations visa sponsorship | 39 (retry)
+linkedin | Prague, Czechia | business intelligence visa sponsorship | 24 (retry)
+linkedin | Lahore, Pakistan | lecturer | 5 (retry)
+linkedin | Karachi, Pakistan | business analyst | 20 (retry) (cut short: blocked)
 discovered employers | added | 7161
+workday | acronis | FAILED: 429 Client Error: Too Many Requests for url: https://acronis.wd502.myworkdayjobs.com/wday/cxs/acroni
 workday | alfalaval | FAILED: 429 Client Error: Too Many Requests for url: https://alfalaval.wd3.myworkdayjobs.com/wday/cxs/alfala
-workday | applied | FAILED: 429 Client Error: Too Many Requests for url: https://applied.wd501.myworkdayjobs.com/wday/cxs/applie
 workday | bb | FAILED: 429 Client Error: Too Many Requests for url: https://bb.wd3.myworkdayjobs.com/wday/cxs/bb/BlackBerry
 workday | belron | FAILED: 429 Client Error: Too Many Requests for url: https://belron.wd3.myworkdayjobs.com/wday/cxs/belron/Ca
 workday | boeing | FAILED: 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/ex
-workday | chathamfinancial | FAILED: 429 Client Error: Too Many Requests for url: https://chathamfinancial.wd501.myworkdayjobs.com/wday/c
+workday | cba | FAILED: 429 Client Error: Too Many Requests for url: https://cba.wd3.myworkdayjobs.com/wday/cxs/cba/x15_Care
 workday | clydeco | FAILED: 429 Client Error: Too Many Requests for url: https://clydeco.wd103.myworkdayjobs.com/wday/cxs/clydec
 workday | corpay | FAILED: 429 Client Error: Too Many Requests for url: https://corpay.wd103.myworkdayjobs.com/wday/cxs/corpay/
 workday | curtisswright | FAILED: 429 Client Error: Too Many Requests for url: https://curtisswright.wd1.myworkdayjobs.com/wday/cxs/cu
-workday | digitalturbine | FAILED: 429 Client Error: Too Many Requests for url: https://digitalturbine.wd501.myworkdayjobs.com/wday/cxs
-workday | equifax | FAILED: 429 Client Error: Too Many Requests for url: https://equifax.wd5.myworkdayjobs.com/wday/cxs/equifax/
 workday | evotecgroup | FAILED: 429 Client Error: Too Many Requests for url: https://evotecgroup.wd3.myworkdayjobs.com/wday/cxs/evot
-workday | firstadvantage | FAILED: 429 Client Error: Too Many Requests for url: https://firstadvantage.wd5.myworkdayjobs.com/wday/cxs/f
 workday | genmills | FAILED: 429 Client Error: Too Many Requests for url: https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmill
-workday | honesthealth | FAILED: 429 Client Error: Too Many Requests for url: https://honesthealth.wd503.myworkdayjobs.com/wday/cxs/h
 workday | independencepetgroup | FAILED: 429 Client Error: Too Many Requests for url: https://independencepetgroup.wd12.myworkdayjobs.com/wda
 workday | kiongroup | FAILED: 429 Client Error: Too Many Requests for url: https://kiongroup.wd3.myworkdayjobs.com/wday/cxs/kiongr
-workday | livenation | FAILED: 429 Client Error: Too Many Requests for url: https://livenation.wd503.myworkdayjobs.com/wday/cxs/liv
-workday | medable | FAILED: 429 Client Error: Too Many Requests for url: https://medable.wd503.myworkdayjobs.com/wday/cxs/medabl
 workday | mhctn | FAILED: 429 Client Error: Too Many Requests for url: https://mhctn.wd12.myworkdayjobs.com/wday/cxs/mhctn/mhc
-workday | nextracker | FAILED: 429 Client Error: Too Many Requests for url: https://nextracker.wd5.myworkdayjobs.com/wday/cxs/nextr
 workday | nttlimited | FAILED: 429 Client Error: Too Many Requests for url: https://nttlimited.wd3.myworkdayjobs.com/wday/cxs/nttli
 workday | oregonstate | FAILED: 429 Client Error: Too Many Requests for url: https://oregonstate.wd501.myworkdayjobs.com/wday/cxs/or
 workday | PayPal | FAILED: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo
@@ -1014,22 +1032,23 @@ workday | sanoma | FAILED: 429 Client Error: Too Many Requests for url: https://
 workday | sju | FAILED: 429 Client Error: Too Many Requests for url: https://sju.wd1.myworkdayjobs.com/wday/cxs/sju/sju/jobs
 workday | ssmh | FAILED: 429 Client Error: Too Many Requests for url: https://ssmh.wd115.myworkdayjobs.com/wday/cxs/ssmh/ssmh
 workday | talentmanagementsolution | FAILED: 429 Client Error: Too Many Requests for url: https://talentmanagementsolution.wd3.myworkdayjobs.com/
-ashby | 130 employers | 3964
+workday | zebra | FAILED: 429 Client Error: Too Many Requests for url: https://zebra.wd501.myworkdayjobs.com/wday/cxs/zebra/ze
+ashby | 130 employers | 3929
 bamboohr | 7 employers | 78
-breezy | 3 employers | 14
-greenhouse | 159 employers | 8719
-icims | 17 employers | 1142
-lever | 7 employers | 71
-oracle | 42 employers | 8986
-personio | 89 employers | 1177
+breezy | 3 employers | 15
+greenhouse | 159 employers | 8732
+icims | 17 employers | 1148
+lever | 7 employers | 70
+oracle | 42 employers | 8983
+personio | 89 employers | 1178
 pinpoint | 5 employers | 60
-recruitee | 34 employers | 878
-smartrecruiters | 39 employers | 9645
-successfactors | 22 employers | 27707
-taleo | 7 employers | 734
+recruitee | 34 employers | 875
+smartrecruiters | 39 employers | 9646
+successfactors | 22 employers | 27820
+taleo | 7 employers | 741
 teamtailor | 21 employers | 404
-workable | 94 employers | 9821
-workday | 44 employers | 399
+workable | 94 employers | 9828
+workday | 44 employers | 462
 workable search | Lisbon | AI product | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
 workable search | Lisbon | strategy | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
 workable search | Lisbon | data scientist | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
@@ -1075,6 +1094,7 @@ workable search | Melbourne | data analyst | FAILED: 429 Client Error: Too Many 
 workable search | Melbourne | business intelligence | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
 workable search | Melbourne | revenue operations | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
 workable search | Melbourne | sales operations | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
+workable search | Melbourne | AI product | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
 workable search | Melbourne | strategy | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
 workable search | Melbourne | data scientist | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
 workable search | Melbourne | business analyst | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
@@ -1088,84 +1108,82 @@ workable search | Auckland | strategy | FAILED: 429 Client Error: Too Many Reque
 workable search | Auckland | data scientist | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
 workable search | Auckland | business analyst | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
 workable search | Auckland | lecturer | FAILED: 429 Client Error: Too Many Requests for url: https://jobs.wo
-workable search | 459 searches | 2800
-locations | missing 7 | looked up 7 | found 1
-checks | descriptions opened 90 | {"dropped earlier": 15, "visa unclear (no mention)": 60, "visa ruled out": 1}
---- search runner 9/10 (31.9 min)
-indeed | Kuwait | power bi | 0
-linkedin | Karachi, Pakistan | data analytics | 30 (cut short: blocked)
+workable search | 459 searches | 2775
+locations | missing 10 | looked up 10 | found 4
+checks | descriptions opened 90 | {"dropped earlier": 14, "visa unclear (no mention)": 50}
+--- search runner 9/10 (26.7 min)
 indeed | Kuwait | lecturer | 0
 linkedin | Karachi, Pakistan | growth analyst | 10 (cut short: blocked)
-indeed | Egypt | sales operations | 22
-linkedin | Islamabad, Pakistan | data scientist | 10 (cut short: blocked)
+indeed | Egypt | sales operations | 24
+linkedin | Islamabad, Pakistan | data scientist | 10
 indeed | Turkey | strategy visa sponsorship | 0
 linkedin | Islamabad, Pakistan | strategy manager | 10
-indeed | Malaysia | pricing analyst | 1
-linkedin | Dubai, United Arab Emirates | data analyst | 99 (cut short: blocked)
+indeed | Malaysia | pricing analyst | 2
+linkedin | Dubai, United Arab Emirates | data analyst | 10 (cut short: blocked)
 indeed | Japan | business analyst visa sponsorship | 1
-linkedin | Dubai, United Arab Emirates | power bi | 100
+linkedin | Dubai, United Arab Emirates | power bi | 30 (cut short: blocked)
 indeed | UK | data scientist visa sponsorship | 0
-linkedin | Abu Dhabi, United Arab Emirates | analytics manager | 20 (cut short: blocked)
-indeed | Ireland | strategy visa sponsorship | 9
-linkedin | United Arab Emirates | assistant professor | 10 (cut short: blocked)
-indeed | Germany | AI product visa sponsorship | 8
+linkedin | Abu Dhabi, United Arab Emirates | analytics manager | 10 (cut short: blocked)
+indeed | Ireland | strategy visa sponsorship | 5
+linkedin | United Arab Emirates | assistant professor | 30 (cut short: blocked)
+indeed | Germany | AI product visa sponsorship | 5
 linkedin | Riyadh, Saudi Arabia | lecturer | BLOCKED (will retry)
 indeed | Poland | business analyst visa sponsorship | 0
-linkedin | Jeddah, Saudi Arabia | data scientist | 10 (cut short: blocked)
+linkedin | Jeddah, Saudi Arabia | data scientist | BLOCKED (will retry)
 indeed | Hungary | data scientist visa sponsorship | 0
-linkedin | Saudi Arabia | strategy and planning | 30 (cut short: blocked)
+linkedin | Saudi Arabia | strategy and planning | 60 (cut short: blocked)
 indeed | Czech Republic | strategy visa sponsorship | 0
 linkedin | Qatar | AI product | 8
 indeed | Portugal | AI product visa sponsorship | 0
-linkedin | Bahrain | sales operations | 19
-indeed | Australia | business analyst visa sponsorship | 3
+linkedin | Bahrain | sales operations | BLOCKED (will retry)
+indeed | Australia | business analyst visa sponsorship | 1
 linkedin | Oman | revenue operations | 7
 indeed | New Zealand | data scientist visa sponsorship | 0
 linkedin | Kuwait | business intelligence | BLOCKED (will retry)
-indeed | Pakistan | analytics manager | 36
+indeed | Pakistan | analytics manager | 43
 linkedin | Jordan | data analyst | 20 (cut short: blocked)
 indeed | Pakistan | CRM | 100
-linkedin | Jordan | power bi | BLOCKED (will retry)
-indeed | Lahore | business analyst | 3
+linkedin | Jordan | power bi | 10 (cut short: blocked)
+indeed | Lahore | business analyst | 4
 linkedin | Egypt | analytics manager | 10 (cut short: blocked)
-indeed | Lahore | business planning | 29
-linkedin | Kuala Lumpur, Malaysia | revenue operations | 10 (cut short: blocked)
+indeed | Lahore | business planning | 28
+linkedin | Kuala Lumpur, Malaysia | revenue operations | 20 (cut short: blocked)
 indeed | Lahore | AI | 35
-linkedin | Tokyo, Japan | data analyst visa sponsorship | BLOCKED (will retry)
+linkedin | Tokyo, Japan | data analyst visa sponsorship | 20 (cut short: blocked)
 indeed | Karachi | data scientist | 0
-linkedin | London, England, United Kingdom | AI product manager visa sponsorship | 40 (cut short: blocked)
-indeed | Karachi | sales operations | 55
-linkedin | Ireland | data scientist visa sponsorship | 44
-indeed | Karachi | trainer | 4
-linkedin | Netherlands | data analyst visa sponsorship | BLOCKED (will retry)
+linkedin | London, England, United Kingdom | AI product manager visa sponsorship | 50
+indeed | Karachi | sales operations | 54
+linkedin | Ireland | data scientist visa sponsorship | BLOCKED (will retry)
+indeed | Karachi | trainer | 3
+linkedin | Netherlands | data analyst visa sponsorship | 10 (cut short: blocked)
 indeed | Islamabad | MIS | 0
-linkedin | Poland | AI product manager visa sponsorship | BLOCKED (will retry)
-indeed | Islamabad | growth | 83
-linkedin | Prague, Czechia | data scientist visa sponsorship | BLOCKED (will retry)
-linkedin: blocked 3 times in a row, waiting 2 minutes
+linkedin | Poland | AI product manager visa sponsorship | 28 (cut short: blocked)
+indeed | Islamabad | growth | 76
+linkedin | Prague, Czechia | data scientist visa sponsorship | 10 (cut short: blocked)
 indeed | United Arab Emirates | power bi | 9
-linkedin | Canada | data analyst visa sponsorship | BLOCKED (will retry)
+linkedin | Canada | data analyst visa sponsorship | 40 (cut short: blocked)
 indeed | United Arab Emirates | lecturer | 0
 linkedin | Australia | AI product manager visa sponsorship | BLOCKED (will retry)
-indeed | Saudi Arabia | sales operations | 27
-linkedin | Lahore, Pakistan | assistant professor | 2
-indeed | Qatar | analytics manager | 3
-linkedin | Lahore, Pakistan | salesforce | 32
+indeed | Saudi Arabia | sales operations | 25
+linkedin | Lahore, Pakistan | assistant professor | BLOCKED (will retry)
+indeed | Qatar | analytics manager | 5
+linkedin | Lahore, Pakistan | salesforce | 10 (cut short: blocked)
 indeed | Bahrain | business analyst | 0
-linkedin | Karachi, Pakistan | revenue operations | 8
-indeed | Bahrain | AI specialist | 2
-indeed | Oman | business planning | 4
-linkedin: retrying 9 blocked searches after a 90 second wait
-linkedin | Riyadh, Saudi Arabia | lecturer | 3 (retry)
-linkedin | Kuwait | business intelligence | 5 (retry)
-linkedin | Jordan | power bi | 50 (retry)
-linkedin | Tokyo, Japan | data analyst visa sponsorship | BLOCKED again
-linkedin | Netherlands | data analyst visa sponsorship | 50 (retry)
-linkedin | Poland | AI product manager visa sponsorship | 30 (retry) (cut short: blocked)
-linkedin | Prague, Czechia | data scientist visa sponsorship | 15 (retry)
-linkedin | Canada | data analyst visa sponsorship | BLOCKED again
-linkedin | Australia | AI product manager visa sponsorship | 32 (retry)
+linkedin | Karachi, Pakistan | revenue operations | 9
+indeed | Bahrain | AI specialist | 1
+linkedin | Karachi, Pakistan | data analytics | 26
+indeed | Oman | business planning | 3
+indeed | Kuwait | power bi | 0
+linkedin: retrying 7 blocked searches after a 90 second wait
+linkedin | Riyadh, Saudi Arabia | lecturer | 1 (retry)
+linkedin | Jeddah, Saudi Arabia | data scientist | BLOCKED again
+linkedin | Bahrain | sales operations | BLOCKED again
+linkedin | Kuwait | business intelligence | 8 (retry)
+linkedin | Ireland | data scientist visa sponsorship | BLOCKED again
+linkedin | Australia | AI product manager visa sponsorship | 30 (retry) (cut short: blocked)
+linkedin | Lahore, Pakistan | assistant professor | 2 (retry)
 discovered employers | added | 7161
+taleo | groupeseb | FAILED: Expecting value: line 2 column 1 (char 2)
 workday | Adobe | FAILED: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte
 workday | allegion | FAILED: 429 Client Error: Too Many Requests for url: https://allegion.wd5.myworkdayjobs.com/wday/cxs/allegio
 workday | aptos | FAILED: 429 Client Error: Too Many Requests for url: https://aptos.wd108.myworkdayjobs.com/wday/cxs/aptos/Ap
@@ -1173,10 +1191,10 @@ workday | bb | FAILED: 429 Client Error: Too Many Requests for url: https://bb.w
 workday | belron | FAILED: 429 Client Error: Too Many Requests for url: https://belron.wd3.myworkdayjobs.com/wday/cxs/belron/OB
 workday | boliden | FAILED: 429 Client Error: Too Many Requests for url: https://boliden.wd3.myworkdayjobs.com/wday/cxs/boliden/
 workday | churchdwight | FAILED: 429 Client Error: Too Many Requests for url: https://churchdwight.wd1.myworkdayjobs.com/wday/cxs/chu
-workday | corteva | FAILED: 429 Client Error: Too Many Requests for url: https://corteva.wd5.myworkdayjobs.com/wday/cxs/corteva/
+workday | cmu | FAILED: 429 Client Error: Too Many Requests for url: https://cmu.wd115.myworkdayjobs.com/wday/cxs/cmu/CMU/jo
 workday | cwi | FAILED: 429 Client Error: Too Many Requests for url: https://cwi.wd1.myworkdayjobs.com/wday/cxs/cwi/CW_Caree
-workday | driscolls | FAILED: 429 Client Error: Too Many Requests for url: https://driscolls.wd5.myworkdayjobs.com/wday/cxs/drisco
 workday | erm | FAILED: 429 Client Error: Too Many Requests for url: https://erm.wd3.myworkdayjobs.com/wday/cxs/erm/ERM_Earl
+workday | ewe | FAILED: 429 Client Error: Too Many Requests for url: https://ewe.wd116.myworkdayjobs.com/wday/cxs/ewe/EWE/jo
 workday | firstam | FAILED: 429 Client Error: Too Many Requests for url: https://firstam.wd1.myworkdayjobs.com/wday/cxs/firstam/
 workday | fourseasons | FAILED: 429 Client Error: Too Many Requests for url: https://fourseasons.wd3.myworkdayjobs.com/wday/cxs/four
 workday | genpact | FAILED: 429 Client Error: Too Many Requests for url: https://genpact.wd108.myworkdayjobs.com/wday/cxs/genpac
@@ -1186,10 +1204,14 @@ workday | ing | FAILED: 429 Client Error: Too Many Requests for url: https://ing
 workday | ivyrehab | FAILED: 429 Client Error: Too Many Requests for url: https://ivyrehab.wd5.myworkdayjobs.com/wday/cxs/ivyreha
 workday | kith | FAILED: 429 Client Error: Too Many Requests for url: https://kith.wd1.myworkdayjobs.com/wday/cxs/kith/Kith_E
 workday | lplfinancial | FAILED: 429 Client Error: Too Many Requests for url: https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lpl
+workday | mvh | FAILED: 429 Client Error: Too Many Requests for url: https://mvh.wd115.myworkdayjobs.com/wday/cxs/mvh/VeNCar
 workday | norconsult | FAILED: 429 Client Error: Too Many Requests for url: https://norconsult.wd3.myworkdayjobs.com/wday/cxs/norco
+workday | nutraceutical | FAILED: 429 Client Error: Too Many Requests for url: https://nutraceutical.wd501.myworkdayjobs.com/wday/cxs/
 workday | orthoclinical | FAILED: 429 Client Error: Too Many Requests for url: https://orthoclinical.wd1.myworkdayjobs.com/wday/cxs/or
+workday | pbjcal | FAILED: 429 Client Error: Too Many Requests for url: https://pbjcal.wd503.myworkdayjobs.com/wday/cxs/pbjcal/
 workday | psu | FAILED: 429 Client Error: Too Many Requests for url: https://psu.wd1.myworkdayjobs.com/wday/cxs/psu/PSU_Acad
 workday | rakuten | FAILED: 429 Client Error: Too Many Requests for url: https://rakuten.wd1.myworkdayjobs.com/wday/cxs/rakuten/
+workday | rxo | FAILED: 429 Client Error: Too Many Requests for url: https://rxo.wd501.myworkdayjobs.com/wday/cxs/rxo/rxojob
 workday | servicetitan | FAILED: 429 Client Error: Too Many Requests for url: https://servicetitan.wd1.myworkdayjobs.com/wday/cxs/ser
 workday | sluhn | FAILED: 429 Client Error: Too Many Requests for url: https://sluhn.wd1.myworkdayjobs.com/wday/cxs/sluhn/SLUH
 workday | stageentertainment | FAILED: 429 Client Error: Too Many Requests for url: https://stageentertainment.wd3.myworkdayjobs.com/wday/c
@@ -1198,94 +1220,100 @@ workday | tcenergy | FAILED: 429 Client Error: Too Many Requests for url: https:
 workday | tnsi | FAILED: 429 Client Error: Too Many Requests for url: https://tnsi.wd1.myworkdayjobs.com/wday/cxs/tnsi/Search
 workday | vertexinc | FAILED: 429 Client Error: Too Many Requests for url: https://vertexinc.wd1.myworkdayjobs.com/wday/cxs/vertex
 workday | zeissgroup | FAILED: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeiss
-ashby | 130 employers | 3872
+ashby | 130 employers | 3873
 bamboohr | 7 employers | 50
 breezy | 3 employers | 8
-greenhouse | 159 employers | 6810
-icims | 17 employers | 1517
-lever | 7 employers | 91
-oracle | 42 employers | 8987
-personio | 89 employers | 932
-pinpoint | 5 employers | 44
+greenhouse | 159 employers | 6777
+icims | 17 employers | 1512
+lever | 7 employers | 93
+oracle | 42 employers | 8985
+personio | 89 employers | 933
+pinpoint | 5 employers | 43
 recruitee | 33 employers | 1043
-smartrecruiters | 39 employers | 8575
-successfactors | 23 employers | 8830
-taleo | 7 employers | 683
-teamtailor | 21 employers | 696
-workable | 94 employers | 5152
-workday | 44 employers | 122
+smartrecruiters | 39 employers | 8566
+successfactors | 23 employers | 8809
+taleo | 7 employers | 495
+teamtailor | 21 employers | 693
+workable | 94 employers | 5148
+workday | 44 employers | 78
 locations | missing 3 | looked up 3 | found 0
-checks | descriptions opened 84 | {"dropped earlier": 6, "visa ruled out": 3, "visa unclear (no mention)": 39, "visa unclear (ad unreadable)": 2}
---- search runner 10/10 (28.3 min)
-indeed | Kuwait | data scientist | 0
-linkedin | Karachi, Pakistan | product analyst | 10 (cut short: blocked)
+checks | descriptions opened 62 | {"dropped earlier": 5, "visa unclear (no mention)": 32}
+--- search runner 10/10 (26.0 min)
 indeed | Egypt | data analyst | 7
-linkedin | Karachi, Pakistan | MIS | 40 (cut short: blocked)
-indeed | Egypt | AI product | 16
-linkedin | Islamabad, Pakistan | lecturer | 8
+linkedin | Karachi, Pakistan | MIS | 30 (cut short: blocked)
+indeed | Egypt | AI product | 18
+linkedin | Islamabad, Pakistan | lecturer | 7
 indeed | Turkey | data analyst relocation | 0
-linkedin | Islamabad, Pakistan | corporate planning | 19
-indeed | Singapore | data analyst | 45
-linkedin | Dubai, United Arab Emirates | business intelligence | 20 (cut short: blocked)
+linkedin | Islamabad, Pakistan | corporate planning | 10 (cut short: blocked)
+indeed | Singapore | data analyst | 43
+linkedin | Dubai, United Arab Emirates | business intelligence | BLOCKED (will retry)
 indeed | Japan | business intelligence visa sponsorship | 2
-linkedin | Abu Dhabi, United Arab Emirates | data analyst | 50 (cut short: blocked)
-indeed | UK | revenue operations visa sponsorship | 20
+linkedin | Abu Dhabi, United Arab Emirates | data analyst | BLOCKED (will retry)
+indeed | UK | revenue operations visa sponsorship | 13
 linkedin | Abu Dhabi, United Arab Emirates | power bi | BLOCKED (will retry)
-indeed | Ireland | data analyst relocation | 2
-linkedin | United Arab Emirates | analytics manager | BLOCKED (will retry)
+linkedin: blocked 3 times in a row, waiting 2 minutes
+indeed | Ireland | data analyst relocation | 1
+linkedin | United Arab Emirates | analytics manager | 20 (cut short: blocked)
 indeed | Netherlands | data analyst visa sponsorship | 0
-linkedin | Riyadh, Saudi Arabia | assistant professor | 1
+linkedin | Riyadh, Saudi Arabia | assistant professor | 0
 indeed | Poland | business intelligence visa sponsorship | 0
 linkedin | Jeddah, Saudi Arabia | lecturer | 1
 indeed | Hungary | revenue operations visa sponsorship | 0
-linkedin | Saudi Arabia | data scientist | 56
+linkedin | Saudi Arabia | data scientist | 10 (cut short: blocked)
 indeed | Czech Republic | data analyst relocation | 0
-linkedin | Qatar | strategy and planning | 10 (cut short: blocked)
+linkedin | Qatar | strategy and planning | BLOCKED (will retry)
 indeed | Canada | data analyst visa sponsorship | 0
-linkedin | Bahrain | AI product | 6
+linkedin | Bahrain | AI product | 3
 indeed | Australia | business intelligence visa sponsorship | 5
-linkedin | Oman | sales operations | 25
+linkedin | Oman | sales operations | 10 (cut short: blocked)
 indeed | New Zealand | revenue operations visa sponsorship | 0
 linkedin | Kuwait | revenue operations | 2
 indeed | Pakistan | product analyst | 12
-linkedin | Jordan | business intelligence | 11
-indeed | Pakistan | pricing analyst | 1
-linkedin | Egypt | data analyst | BLOCKED (will retry)
-indeed | Lahore | business intelligence | 7
-linkedin | Egypt | power bi | 50 (cut short: blocked)
-indeed | Lahore | strategy and operations | 15
+linkedin | Jordan | business intelligence | BLOCKED (will retry)
+indeed | Pakistan | pricing analyst | 2
+linkedin | Egypt | data analyst | 10 (cut short: blocked)
+indeed | Lahore | business intelligence | 6
+linkedin | Egypt | power bi | 100
+indeed | Lahore | strategy and operations | 16
 linkedin | Kuala Lumpur, Malaysia | AI product | 10 (cut short: blocked)
-indeed | Lahore | AI product | 9
-linkedin | Tokyo, Japan | business intelligence visa sponsorship | BLOCKED (will retry)
+indeed | Lahore | AI product | 12
+linkedin | Tokyo, Japan | business intelligence visa sponsorship | 10 (cut short: blocked)
 indeed | Karachi | machine learning | 1
-linkedin | London, England, United Kingdom | strategy visa sponsorship | 50
+linkedin | London, England, United Kingdom | strategy visa sponsorship | BLOCKED (will retry)
 indeed | Karachi | salesforce | 1
-linkedin | Ireland | revenue operations visa sponsorship | 10 (cut short: blocked)
-indeed | Islamabad | data analyst | 6
-linkedin | Netherlands | business intelligence visa sponsorship | 50
+linkedin | Ireland | revenue operations visa sponsorship | BLOCKED (will retry)
+indeed | Islamabad | data analyst | 7
+linkedin | Netherlands | business intelligence visa sponsorship | BLOCKED (will retry)
+linkedin: still blocked, skipped the rest on this runner
 indeed | Islamabad | strategy | 45
-linkedin | Poland | strategy visa sponsorship | BLOCKED (will retry)
-indeed | Islamabad | operations analyst | 2
-linkedin | Prague, Czechia | revenue operations visa sponsorship | 9
-indeed | United Arab Emirates | data scientist | 2
-linkedin | Canada | business intelligence visa sponsorship | BLOCKED (will retry)
-indeed | Saudi Arabia | data analyst | 9
-linkedin | Australia | strategy visa sponsorship | 48 (cut short: blocked)
-indeed | Saudi Arabia | AI product | 14
-linkedin | Lahore, Pakistan | analytics manager | 8
-indeed | Qatar | strategy | 31
-linkedin | Lahore, Pakistan | AI specialist | 16
+linkedin: still blocked, skipped the rest on this runner
+indeed | Islamabad | operations analyst | 3
+linkedin: still blocked, skipped the rest on this runner
+indeed | United Arab Emirates | data scientist | 5
+linkedin: still blocked, skipped the rest on this runner
+indeed | Saudi Arabia | data analyst | 8
+linkedin: still blocked, skipped the rest on this runner
+indeed | Saudi Arabia | AI product | 16
+linkedin: still blocked, skipped the rest on this runner
+indeed | Qatar | strategy | 32
+linkedin: still blocked, skipped the rest on this runner
 indeed | Bahrain | business intelligence | 1
-linkedin | Karachi, Pakistan | sales operations | 30 (cut short: blocked)
+linkedin: still blocked, skipped the rest on this runner
 indeed | Bahrain | pricing analyst | 0
+linkedin: still blocked, skipped the rest on this runner
 indeed | Oman | revenue operations | 3
-linkedin: retrying 6 blocked searches after a 90 second wait
-linkedin | Abu Dhabi, United Arab Emirates | power bi | 70 (retry) (cut short: blocked)
-linkedin | United Arab Emirates | analytics manager | 39 (retry) (cut short: blocked)
-linkedin | Egypt | data analyst | BLOCKED again
-linkedin | Tokyo, Japan | business intelligence visa sponsorship | 40 (retry) (cut short: blocked)
-linkedin | Poland | strategy visa sponsorship | 40 (retry) (cut short: blocked)
-linkedin | Canada | business intelligence visa sponsorship | 48 (retry) (cut short: blocked)
+linkedin: still blocked, skipped the rest on this runner
+indeed | Kuwait | data scientist | 0
+linkedin: still blocked, skipped the rest on this runner
+linkedin: retrying 8 blocked searches after a 90 second wait
+linkedin | Dubai, United Arab Emirates | business intelligence | 80 (retry) (cut short: blocked)
+linkedin | Abu Dhabi, United Arab Emirates | data analyst | 20 (retry) (cut short: blocked)
+linkedin | Abu Dhabi, United Arab Emirates | power bi | 10 (retry) (cut short: blocked)
+linkedin | Qatar | strategy and planning | 20 (retry) (cut short: blocked)
+linkedin | Jordan | business intelligence | 17 (retry)
+linkedin | London, England, United Kingdom | strategy visa sponsorship | 50 (retry)
+linkedin | Ireland | revenue operations visa sponsorship | BLOCKED again
+linkedin | Netherlands | business intelligence visa sponsorship | 10 (retry) (cut short: blocked)
 discovered employers | added | 7161
 workday | adventisthealthcare | FAILED: 429 Client Error: Too Many Requests for url: https://adventisthealthcare.wd1.myworkdayjobs.com/wday/
 workday | alliancewd | FAILED: 429 Client Error: Too Many Requests for url: https://alliancewd.wd3.myworkdayjobs.com/wday/cxs/allia
@@ -1293,6 +1321,7 @@ workday | aritzia | FAILED: 429 Client Error: Too Many Requests for url: https:/
 workday | bbinsurance | FAILED: 429 Client Error: Too Many Requests for url: https://bbinsurance.wd1.myworkdayjobs.com/wday/cxs/bbin
 workday | boydgroup | FAILED: 429 Client Error: Too Many Requests for url: https://boydgroup.wd1.myworkdayjobs.com/wday/cxs/boydgr
 workday | cibc | FAILED: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/search
+workday | cni | FAILED: 429 Client Error: Too Many Requests for url: https://cni.wd503.myworkdayjobs.com/wday/cxs/cni/CNI/jo
 workday | cotality | FAILED: 429 Client Error: Too Many Requests for url: https://cotality.wd115.myworkdayjobs.com/wday/cxs/cotal
 workday | dtna | FAILED: 429 Client Error: Too Many Requests for url: https://dtna.wd5.myworkdayjobs.com/wday/cxs/dtna/DTNA_e
 workday | erm | FAILED: 429 Client Error: Too Many Requests for url: https://erm.wd3.myworkdayjobs.com/wday/cxs/erm/erm_expe
@@ -1307,6 +1336,7 @@ workday | jas | FAILED: 429 Client Error: Too Many Requests for url: https://jas
 workday | magnitudesoftware | FAILED: 429 Client Error: Too Many Requests for url: https://magnitudesoftware.wd1.myworkdayjobs.com/wday/cx
 workday | mizuho | FAILED: 429 Client Error: Too Many Requests for url: https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mi
 workday | mypath | FAILED: 429 Client Error: Too Many Requests for url: https://mypath.wd115.myworkdayjobs.com/wday/cxs/mypath/
+workday | nordsonhcm | FAILED: 429 Client Error: Too Many Requests for url: https://nordsonhcm.wd501.myworkdayjobs.com/wday/cxs/nor
 workday | nwis | FAILED: 429 Client Error: Too Many Requests for url: https://nwis.wd12.myworkdayjobs.com/wday/cxs/nwis/NW/jo
 workday | osu | FAILED: 429 Client Error: Too Many Requests for url: https://osu.wd1.myworkdayjobs.com/wday/cxs/osu/osucaree
 workday | ptc | FAILED: 429 Client Error: Too Many Requests for url: https://ptc.wd1.myworkdayjobs.com/wday/cxs/ptc/PTC/jobs
@@ -1322,33 +1352,30 @@ workday | zoetis | FAILED: 429 Client Error: Too Many Requests for url: https://
 ashby | 130 employers | 3681
 bamboohr | 7 employers | 87
 breezy | 3 employers | 27
-greenhouse | 158 employers | 14496
-icims | 18 employers | 1348
-lever | 7 employers | 177
-oracle | 42 employers | 7441
-personio | 89 employers | 1481
-pinpoint | 5 employers | 53
-recruitee | 33 employers | 1094
-smartrecruiters | 39 employers | 7067
-successfactors | 23 employers | 3806
-taleo | 7 employers | 849
+greenhouse | 158 employers | 14503
+icims | 18 employers | 1351
+lever | 7 employers | 179
+oracle | 42 employers | 7374
+personio | 89 employers | 1418
+pinpoint | 5 employers | 52
+recruitee | 33 employers | 1095
+smartrecruiters | 39 employers | 7047
+successfactors | 23 employers | 3783
+taleo | 7 employers | 757
 teamtailor | 20 employers | 454
-workable | 95 employers | 7529
-workday | 44 employers | 470
-locations | missing 18 | looked up 18 | found 5
-checks | descriptions opened 89 | {"dropped earlier": 11, "visa unclear (no mention)": 56, "visa ruled out": 1}
---- sites runner 1/4 (1.1 min)
-company sites | {"read": 45, "unchanged": 696, "failed": 9, "jobs": 22}
-locations | missing 3 | looked up 3 | found 1
+workable | 95 employers | 7537
+workday | 44 employers | 384
+locations | missing 18 | looked up 18 | found 4
+checks | descriptions opened 68 | {"dropped earlier": 7, "visa unclear (no mention)": 41, "visa ruled out": 1}
+--- sites runner 1/4 (2.2 min)
+company sites | {"read": 197, "unchanged": 542, "failed": 11, "jobs": 2}
 checks | descriptions opened 0 | {}
---- sites runner 2/4 (2.2 min)
-company sites | {"read": 46, "unchanged": 697, "failed": 7, "jobs": 1}
-locations | missing 1 | looked up 1 | found 0
+--- sites runner 2/4 (2.5 min)
+company sites | {"read": 196, "unchanged": 542, "failed": 12, "jobs": 8}
+checks | descriptions opened 0 | {"dropped earlier": 1}
+--- sites runner 3/4 (2.3 min)
+company sites | {"read": 200, "unchanged": 543, "failed": 7, "jobs": 6}
 checks | descriptions opened 0 | {}
---- sites runner 3/4 (1.3 min)
-company sites | {"read": 53, "unchanged": 689, "failed": 8, "jobs": 13}
+--- sites runner 4/4 (2.5 min)
+company sites | {"read": 190, "unchanged": 542, "failed": 18, "jobs": 9}
 checks | descriptions opened 0 | {}
---- sites runner 4/4 (2.4 min)
-company sites | {"read": 45, "unchanged": 696, "failed": 9, "jobs": 13}
-locations | missing 1 | looked up 1 | found 1
-checks | descriptions opened 0 | {"visa unclear (no mention)": 1}
